@@ -6,7 +6,7 @@ import { siteMetadata } from "../site";
 import { EXPERIENCE } from "../data/experience";
 import { SKILLS } from "../data/skills";
 
-const { siteUrl, name, jobTitle, description, twitterUsername, github, linkedin, location } =
+const { siteUrl, name, jobTitle, tagline, description, twitterUsername, github, linkedin, location } =
   siteMetadata;
 
 export const PERSON_ID = `${siteUrl}/#person`;
@@ -20,7 +20,7 @@ export function personSchema(image: string) {
     "@id": PERSON_ID,
     name,
     jobTitle,
-    description,
+    description: tagline,
     url: siteUrl,
     image,
     address: {
@@ -47,6 +47,7 @@ export function websiteSchema() {
     "@id": WEBSITE_ID,
     url: `${siteUrl}/`,
     name: siteMetadata.title,
+    alternateName: [siteMetadata.searchAlias, new URL(siteUrl).hostname],
     description,
     publisher: { "@id": PERSON_ID },
     inLanguage: "en",
@@ -57,7 +58,7 @@ export function profilePageSchema(image: string) {
   return {
     "@type": "ProfilePage",
     url: `${siteUrl}/`,
-    name: `${name} — ${jobTitle}`,
+    name: `${name}, ${jobTitle}`,
     isPartOf: { "@id": WEBSITE_ID },
     mainEntity: { "@id": PERSON_ID },
     primaryImageOfPage: image,
@@ -73,7 +74,7 @@ export interface ProjectRef {
 export function projectsItemList(projects: ProjectRef[]) {
   return {
     "@type": "ItemList",
-    name: `${name} — Projects`,
+    name: `${name}: Projects`,
     numberOfItems: projects.length,
     itemListElement: projects.map((p, i) => ({
       "@type": "ListItem",

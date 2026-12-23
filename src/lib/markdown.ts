@@ -70,7 +70,7 @@ export function postMarkdown(post: Post): string {
   const { title, description: desc, date, techs, code, code2, demo, tags } = post.data;
 
   const facts = [
-    `- **Author:** ${name} (${jobTitle}) — ${siteUrl}`,
+    `- **Author:** ${name} (${jobTitle}), ${siteUrl}`,
     `- **Published:** ${monthYear(date)}`,
     `- **Project page:** ${postUrl(post)} (screenshots and diagrams are on that page)`,
     techs.length ? `- **Tech:** ${techs.join(", ")}` : null,
@@ -93,7 +93,7 @@ export function postMarkdown(post: Post): string {
     "",
     "---",
     "",
-    `From the project archive of ${name} — ${siteUrl}. Machine-readable index: ${siteUrl}/llms.txt`,
+    `From the project archive of ${name}: ${siteUrl}. Machine-readable index: ${siteUrl}/llms.txt`,
     "",
   ].join("\n");
 }
@@ -101,7 +101,7 @@ export function postMarkdown(post: Post): string {
 /** The homepage content — profile, experience, skills — as markdown. */
 export function profileMarkdown(posts: Post[]): string {
   const lines: string[] = [
-    `# ${name} — ${jobTitle}`,
+    `# ${name}, ${jobTitle}`,
     "",
     `> ${tagline}`,
     "",
@@ -136,7 +136,7 @@ export function profileMarkdown(posts: Post[]): string {
 
   lines.push("### Earlier roles and communities", "");
   for (const role of EARLY) {
-    lines.push(`- **${role.org}** — ${role.role} (${role.date})${role.url ? ` — ${role.url}` : ""}`);
+    lines.push(`- **${role.org}**: ${role.role} (${role.date})${role.url ? `, ${role.url}` : ""}`);
   }
   lines.push("");
 
@@ -152,7 +152,7 @@ export function profileMarkdown(posts: Post[]): string {
 
   lines.push("## Projects", "");
   for (const post of posts) {
-    lines.push(`- [${post.data.title}](${postUrl(post)}) — ${post.data.description}`);
+    lines.push(`- [${post.data.title}](${postUrl(post)}): ${post.data.description}`);
     lines.push(`  - Markdown: ${postMarkdownUrl(post)}`);
   }
   lines.push("");
@@ -163,7 +163,7 @@ export function profileMarkdown(posts: Post[]): string {
 /** The llms.txt index: what this site is, and where to read each part of it. */
 export function llmsTxt(posts: Post[]): string {
   const lines: string[] = [
-    `# ${name} — ${jobTitle}`,
+    `# ${name}, ${jobTitle}`,
     "",
     `> ${tagline} Based in ${location.city}, ${location.region}. This site is a personal portfolio: a profile, work history, skills and ${posts.length} project write-ups.`,
     "",
@@ -171,7 +171,7 @@ export function llmsTxt(posts: Post[]): string {
     "",
     "## Profile",
     "",
-    `- [About, experience and skills](${siteUrl}/about.md): ${jobTitle} in ${location.city}, ${location.region} — full work history, current stack and skill breakdown.`,
+    `- [About, experience and skills](${siteUrl}/about.md): ${jobTitle} in ${location.city}, ${location.region}: full work history, current stack and skill breakdown.`,
     `- [Portfolio homepage](${siteUrl}/): profile, project log, skills and contact.`,
     `- [GitHub](${github}): source for most of the projects below.`,
     `- [LinkedIn](${linkedin}): professional profile.`,

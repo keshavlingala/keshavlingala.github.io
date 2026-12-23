@@ -29,7 +29,7 @@ const {
    or Google reports "duplicate, chose a different canonical". */
 const canonicalPath = (pathname || "").replace(/^\/+|\/+$/g, "");
 const seo = {
-  title: title || `${authorName} — ${jobTitle}`,
+  title: title || `${authorName}, ${jobTitle}`,
   description: description || defaultDescription,
   image: `${siteUrl}${image || defaultImage.src}`,
   url: canonicalPath ? `${siteUrl}/${canonicalPath}/` : `${siteUrl}/`,

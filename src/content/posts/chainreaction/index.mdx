@@ -1,8 +1,8 @@
 ---
-title: "Chain Reaction Game with AI: A Minimax Algorithm Challenge"
+title: "Chain Reaction Game: Play Online Against a Minimax AI"
 slug: chainreaction
 tags: ['Angular Application','Angular Multi module','Javascript','Typescript','HTML','SCSS','Front-end Application','Keshav Reddy','Keshav Reddy Lingala','Lingala Keshav Reddy','Keshav']
-description: "Imagine a classic board game with a twist: a strategic challenge powered by advanced AI. Chain Reaction combines Angular 15 and the Minimax algorithm to create a web-based game where players vie for control of the board. With sleek Angular Material design and AI that intelligently counters your moves, this game offers a compelling blend of strategy and technology. Play against friends or test your skills against an AI opponent on a dynamic web platform hosted on Firebase."
+description: "Play the Chain Reaction grid game online against a Minimax AI or a friend. Learn the rules and strategy, and see how the AI works, with full TypeScript source."
 featuredImage: feature.png
 date: '2022-12-14'
 code: https://github.com/keshavlingala/ChainReactionMinMax
@@ -12,19 +12,30 @@ techs: [HTML, CSS, Javascript, Typescript, Angular, Firebase]
 
 
 
-> Live demo: https://chainreactionai.web.app/
+> **[Play Chain Reaction in your browser](https://chainreactionai.web.app/)** against the AI or a friend. The [source code is on GitHub](https://github.com/keshavlingala/ChainReactionMinMax).
 
 ## Abstract
 
 Chain Reaction is a turn-based board game built from scratch as an Angular 15 web application, with an AI opponent driven by the Minimax algorithm written in TypeScript. Players take turns placing orbs on a grid; when a cell reaches critical mass it explodes into its neighbors, converting their orbs and often triggering cascading chain reactions. The objective is to eliminate every opponent orb from the board. The app supports human vs. human, human vs. computer, and computer vs. computer with human interaction, and tracks a live scoreboard throughout the game. It is hosted on Firebase and playable in any browser.
 
-## The Game
+## How to Play Chain Reaction
 
-Chain Reaction is a deterministic, perfect-information combinatorial game for two to eight players — no dice, no hidden state, yet remarkably unpredictable in practice. The board is an *m × n* grid (typically 9 × 6). Each cell has a critical mass equal to its number of orthogonally adjacent cells: 4 for interior cells, 3 along the edges, and 2 in the corners.
+Chain Reaction is a deterministic, perfect-information combinatorial game for two to eight players: no dice, no hidden state, yet remarkably unpredictable in practice. The board is an *m × n* grid (typically 9 × 6). Each cell has a critical mass equal to its number of orthogonally adjacent cells: 4 for interior cells, 3 along the edges, and 2 in the corners.
 
-Players take turns placing an orb in an empty cell or one that already holds their own orbs. When a cell's orb count reaches its critical mass, it explodes: it loses orbs equal to its critical mass and sends one orb to each orthogonally adjacent cell. Any opponent orbs in those cells are converted to the exploding player's color, which can set off further explosions — a chain reaction that continues until every cell is stable. A player is out once they lose all of their orbs.
+Players take turns placing an orb in an empty cell or one that already holds their own orbs. When a cell's orb count reaches its critical mass, it explodes: it loses orbs equal to its critical mass and sends one orb to each orthogonally adjacent cell. Any opponent orbs in those cells are converted to the exploding player's color, which can set off further explosions, a chain reaction that continues until every cell is stable. A player is out once they lose all of their orbs.
 
-## Heuristic Strategy
+This version is for two players, each a human or the AI, on a square board from 2 × 2 up to 5 × 5.
+
+## Chain Reaction Strategy
+
+A few habits follow directly from the rules:
+
+- **Take corners early.** A corner explodes at 2 orbs and has only two neighbors, so it is the quickest cell to load and the hardest to attack.
+- **Then work the edges.** They need 3 orbs and have three neighbors. Interior cells need 4 and can be hit from every side.
+- **Count before you place.** A cell one orb short of its critical mass is a threat. Don't build next to an opponent's loaded cell unless you can explode first.
+- **Don't trust the score.** One explosion can convert a whole cluster, so a big lead in orbs can vanish in a single turn.
+
+## How the AI Scores a Position
 
 A player's score is the total number of orbs they hold on the board. The heuristic for any non-terminal state is `currentPlayerScore − opponentScore`. Terminal states return `+Infinity` if the maximizing player has won and `−Infinity` if they have lost.
 
@@ -91,9 +102,9 @@ The game models the board as a grid of cells, encodes the explosion and chain-re
 
 ### Optimization
 
-The naive search is extremely expensive. Each move expands into a modified DFS/BFS over the board to compute the resulting state, and that expansion happens for every candidate move at every layer of the Minimax tree. On a 5 × 5 board a player can have ~25 possible moves; at a search depth of 3 that is roughly `n³` move combinations, and if each state evaluation costs about `n⁴`, the worst case approaches `O(n⁶)` — dangerously slow.
+The naive search is extremely expensive. Each move expands into a modified DFS/BFS over the board to compute the resulting state, and that expansion happens for every candidate move at every layer of the Minimax tree. On a 5 × 5 board a player can have ~25 possible moves; at a search depth of 3 that is roughly `n³` move combinations, and if each state evaluation costs about `n⁴`, the worst case approaches `O(n⁶)`, which is dangerously slow.
 
-The key observation was that the same board states recur constantly across the search. Adding memoization to every state-independent function — `actions`, `result`, `maxValue`, `minValue`, and `utility` — caches these repeated computations and brings the decision time down dramatically.
+The key observation was that the same board states recur constantly across the search. Adding memoization to every state-independent function (`actions`, `result`, `maxValue`, `minValue`, and `utility`) caches these repeated computations and brings the decision time down dramatically.
 
 ```typescript
 const memorize = new Map<string, any>();
