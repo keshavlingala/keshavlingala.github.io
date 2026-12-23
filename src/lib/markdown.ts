@@ -10,6 +10,7 @@ import type { CollectionEntry } from "astro:content";
 import { siteMetadata } from "../site";
 import { EXPERIENCE, EARLY } from "../data/experience";
 import { CATEGORIES, SKILLS } from "../data/skills";
+import { UNDATED_PROJECTS } from "../data/undated-projects";
 
 const { siteUrl, name, jobTitle, tagline, description, github, linkedin, email, location } =
   siteMetadata;
@@ -155,6 +156,7 @@ export function profileMarkdown(posts: Post[]): string {
     lines.push(`- [${post.data.title}](${postUrl(post)}): ${post.data.description}`);
     lines.push(`  - Markdown: ${postMarkdownUrl(post)}`);
   }
+  for (const p of UNDATED_PROJECTS) lines.push(`- [${p.title}](${p.url}): ${p.description}`);
   lines.push("");
 
   return lines.join("\n");
@@ -184,6 +186,7 @@ export function llmsTxt(posts: Post[]): string {
     const summary = post.data.description.split(/(?<=\.)\s/)[0];
     lines.push(`- [${post.data.title}](${postMarkdownUrl(post)}): ${summary}`);
   }
+  for (const p of UNDATED_PROJECTS) lines.push(`- [${p.title}](${p.url}): ${p.description}`);
 
   lines.push(
     "",

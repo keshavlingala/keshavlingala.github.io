@@ -1,6 +1,7 @@
 ---
 import { getCollection } from "astro:content";
 import { Image } from "astro:assets";
+import { UNDATED_PROJECTS } from "../data/undated-projects";
 
 const posts = (await getCollection("posts")).sort(
   (a, b) => b.data.date.getTime() - a.data.date.getTime(),
@@ -93,6 +94,42 @@ const blurb = (t: string, n = 155) => {
         </section>
       ))
     }
+    <section class="log-group">
+      <div class="log-year">
+        <span class="log-year-node" aria-hidden="true"></span>
+        <h3>More</h3>
+      </div>
+      <div class="log-rows">
+        {
+          UNDATED_PROJECTS.map((p) => (
+            <div class="log-row">
+              <span class="log-node" aria-hidden="true" />
+              <a class="log-rowlink" href={p.url} target="_blank" rel="noopener noreferrer">
+                <div class="log-main">
+                  <div class="log-titlerow">
+                    <h4 class="log-title">{p.title}</h4>
+                  </div>
+                  <p class="log-blurb">{p.description}</p>
+                </div>
+                <span class="log-arrow" aria-hidden="true">
+                  →
+                </span>
+              </a>
+              <a
+                class="log-thumb"
+                href={p.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                tabindex="-1"
+                aria-hidden="true"
+              >
+                <img src={p.image} alt="" loading="lazy" />
+              </a>
+            </div>
+          ))
+        }
+      </div>
+    </section>
   </div>
 </div>
 
