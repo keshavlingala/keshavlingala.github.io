@@ -1,8 +1,8 @@
-# Dynamic Timeline for Angular: angular2-timeline
+# Angular Timeline Component: angular2-timeline
 
-> Build visually compelling timelines effortlessly with angular2-timeline—a CSS-based Angular library designed to display dynamic data in a sleek, customizable timeline view. Tailor the design and colors of each timeline item to suit your application's style, ensuring that your content stands out. Perfect for creating responsive timelines that look great on any device, this library offers simple installation and intuitive usage to streamline your development process. Elevate your Angular projects with a timeline component that’s both powerful and easy to implement.
+> A responsive Angular timeline component with custom dot colors. Covers the angular2-timeline npm library and a small standalone version to copy for Angular 17+.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** August 2020
 - **Project page:** https://keshav.codes/angular2-timeline/ (screenshots and diagrams are on that page)
 - **Tech:** Angular, CSS, HTML, Typescript
@@ -18,7 +18,7 @@
 
 A lightweight, CSS-based Angular library, published to npm, for rendering dynamic data as a clean, responsive timeline. Each item's colors are individually customizable so the component blends into any design.
 
-> This library is no longer maintained.
+> This library is no longer maintained. It was built for Angular 10 and last published in August 2020. On a newer version, copy the [standalone component below](#angular-timeline-without-a-library) instead.
 
 ## Installation
 
@@ -108,7 +108,68 @@ Set a dot color per item with a HEX code:
 </timeline>
 ```
 
-# Features
+## Angular Timeline Without a Library
+
+A vertical timeline needs very little code, so on Angular 17 and up I'd write it as a standalone component rather than install a package. The line is a left border, and the dot is positioned on top of it:
+
+```typescript
+import {Component, Input} from '@angular/core';
+
+@Component({
+  selector: 'timeline-item',
+  standalone: true,
+  template: `
+    <span class="dot" [style.background-color]="color"></span>
+    <ng-content></ng-content>
+  `,
+  styles: [`
+    :host {
+      display: block;
+      position: relative;
+      padding: 0 0 24px 28px;
+      border-left: 3px solid #007bff7a;
+    }
+    .dot {
+      position: absolute;
+      left: -8px;
+      top: 4px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+    }
+  `],
+})
+export class TimelineItemComponent {
+  @Input() color = '#ec407a';
+}
+```
+
+Then loop over your data. Anything you put inside the tag becomes the content of that item:
+
+```typescript
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  imports: [TimelineItemComponent],
+  template: `
+    @for (event of events; track event.title) {
+      <timeline-item [color]="event.color">
+        <h3>{{ event.title }}</h3>
+        <p>{{ event.date }}</p>
+      </timeline-item>
+    }
+  `,
+})
+export class AppComponent {
+  events = [
+    {title: 'Kickoff', date: 'Jan 2026', color: '#ec407a'},
+    {title: 'Beta', date: 'Mar 2026', color: '#26c6da'},
+    {title: 'Launch', date: 'Jun 2026', color: '#ffc107'},
+  ];
+}
+```
+
+## Features
 
 - Mobile responsive
 - Customizable dot color for each timeline item
@@ -117,4 +178,4 @@ Set a dot color per item with a HEX code:
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt

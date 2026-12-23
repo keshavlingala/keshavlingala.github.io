@@ -2,7 +2,7 @@
 
 > This project leverages cutting-edge Big Data technologies to process financial data from Splitwise, both in real-time and batch modes, providing valuable insights with lightning speed. Utilizing a powerful stack that includes Kafka, Spark, Spring Boot, Cassandra, and Docker, this project showcases the seamless integration and real-time processing capabilities of modern Big Data tools. Whether you're tracking shared expenses with friends or analyzing large datasets for business decisions, this system delivers fast, efficient, and scalable solutions.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** May 2023
 - **Project page:** https://keshav.codes/bigdata/ (screenshots and diagrams are on that page)
 - **Tech:** Apache Kafka, Apache Spark, Spring Boot, Apache Hadoop, Apache Cassandra, Docker, Kotlin, Bash, Git
@@ -59,7 +59,7 @@ Docker Desktop should look like this:
 
 *Figure: Docker Desktop*
 
-Give Cassandra and Kafka about 60 seconds to start. The `cassandra-init` service is expected to stop after ~65 seconds (depending on machine speed) once it has initialized the database — if it stops before the database is ready, run it again and wait another 60 seconds. This is only needed the first time.
+Give Cassandra and Kafka about 60 seconds to start. The `cassandra-init` service is expected to stop after ~65 seconds (depending on machine speed) once it has initialized the database. If it stops before the database is ready, run it again and wait another 60 seconds. This is only needed the first time.
 
 Once Cassandra is up and initialized, start the `jobscheduler` service, then register a Splitwise user:
 
@@ -86,4 +86,4 @@ Finally, start the `sparkanalysis` service to generate reports into the [output]
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt

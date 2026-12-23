@@ -2,7 +2,7 @@
 
 > Imagine a dynamic platform where students collaborate effortlessly, stay updated, and manage their academic lives in one place. This project brings that vision to life with a vibrant Angular-based dashboard integrated with Google Firebase and Bootstrap. Whether you're posting updates, managing events, tackling quizzes, or sharing status updates, this platform is designed for seamless interaction and collaboration. Awarded 2nd place in the Scholar Jet Wayfair competition, this dashboard revolutionizes student engagement with intuitive features and a user-friendly interface.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** May 2019
 - **Project page:** https://keshav.codes/seeinghome/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Javascript, Typescript, Angular, Firebase, Bootstrap
@@ -62,4 +62,4 @@ Every user has their own profile showing the posts they've uploaded.
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt

@@ -2,7 +2,7 @@
 
 > Imagine effortlessly managing all your transactions from a single, intuitive interface. This project delivers a cutting-edge payment portal that seamlessly integrates a sleek Angular front-end with a robust Spring Boot REST API and a MySQL backend. From logging in and making transactions to reviewing your transaction history and analyzing data through dynamic dashboards, this application ensures a smooth, efficient payment experience. Explore the advanced features of this full-stack solution and experience the future of digital payments.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** August 2021
 - **Project page:** https://keshav.codes/payment-dbs/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Javascript, Typescript, Angular, Spring Boot, MySQL, PWA
@@ -12,13 +12,13 @@
 
 ---
 
-A payment portal front end integrated with a Spring Boot backend — the [Payment Spring Server](https://github.com/keshavlingala/payment-project).
+A payment portal front end integrated with a Spring Boot backend, the [Payment Spring Server](https://github.com/keshavlingala/payment-project).
 
 ## Employee Login (Optional)
 
 *Figure: Login Screen*
 
-## Home Screen — Transaction Form
+## Home Screen: Transaction Form
 
 *Figure: Home Page*
 
@@ -54,4 +54,4 @@ A REST API exposing minimal endpoints with CRUD operations over a MySQL 5 databa
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt

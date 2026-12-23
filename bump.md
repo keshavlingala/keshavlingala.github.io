@@ -2,7 +2,7 @@
 
 > Imagine a system where managing and fixing potholes is streamlined and efficient. Bump is a cutting-edge pothole management application designed to bridge the gap between citizens, contractors, and government authorities. Built with Angular and Spring Boot, and utilizing AWS and Firebase, Bump allows citizens to report potholes with just a few clicks, including GPS location and photos. Contractors can bid on repair jobs, and the government can oversee the entire process, ensuring timely resolutions. With a Progressive Web App (PWA) design, Bump offers offline capabilities, mobile responsiveness, and a user-friendly interface for all stakeholders. Revolutionize pothole management and improve public infrastructure with Bump.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** May 2021
 - **Project page:** https://keshav.codes/bump/ (screenshots and diagrams are on that page)
 - **Tech:** Angular, Spring Boot, AWS, MySQL, Firebase, PWA, Jira, Bootstrap
@@ -18,7 +18,7 @@
 
 Bump was built around a problem statement from the Smart India Hackathon (SIH):
 
-> **Problem:** Goa faced heavy rains, and potholes became the government's biggest maintenance challenge. The core issue is coordination — there is a fundamental disconnect between civil agencies, the public, and elected representatives. The goal is a mobile-based dynamic reporting system that keeps information flowing between all stakeholders and improves governance through greater public involvement.
+> **Problem:** Goa faced heavy rains, and potholes became the government's biggest maintenance challenge. The core issue is coordination: there is a fundamental disconnect between civil agencies, the public, and elected representatives. The goal is a mobile-based dynamic reporting system that keeps information flowing between all stakeholders and improves governance through greater public involvement.
 
 - **Organization:** Govt. of Goa
 - **Category:** Software
@@ -74,4 +74,4 @@ Citizens upload pothole details, with the location captured automatically via GP
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt

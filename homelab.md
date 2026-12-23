@@ -2,7 +2,7 @@
 
 > A home server in my apartment that runs local AI models, image and video generation, my finance system and my file storage. Every service has its own HTTPS address on my private network, and I manage all of it from my phone.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** July 2026
 - **Project page:** https://keshav.codes/homelab/ (screenshots and diagrams are on that page)
 - **Tech:** Docker, Bash, Python, Ollama, ComfyUI, Anthropic, Git, Ubuntu, Tailscale, Caddy, AdGuard Home, NVIDIA, Samba, LVM
@@ -92,4 +92,4 @@ The whole machine is set up by numbered, idempotent shell scripts, so rebuilding
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt

@@ -2,7 +2,7 @@
 
 > A site for discovering Indian handicrafts and trying them at home, in English and Hindi: 36 crafts, 86 step-by-step activities and a quiz that suggests where to start.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** October 2026
 - **Project page:** https://keshav.codes/hastkala/ (screenshots and diagrams are on that page)
 - **Tech:** React, Typescript, Postgresql, Firebase, Github Actions, PWA, ComfyUI, Supabase, Vite, i18next, Gemini
@@ -55,4 +55,4 @@ Community posts, workshop booking and artisan profiles are built but hidden unti
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt

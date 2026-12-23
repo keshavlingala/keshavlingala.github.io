@@ -2,7 +2,7 @@
 
 > Automation for the Firefly III ledger my partner and I share. It imports and categorises our transactions every morning, splits shared spending, builds a dashboard, and answers questions in Telegram.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** August 2026
 - **Project page:** https://keshav.codes/finance-bot/ (screenshots and diagrams are on that page)
 - **Tech:** Python, Postgresql, Docker, Neural Networks, Bash, SQLite, Telegram, Firefly III
@@ -62,4 +62,4 @@ It runs on my own hardware, so our financial data never leaves the house.
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt

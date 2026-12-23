@@ -2,7 +2,7 @@
 
 > Imagine managing a high-tech conference room with an intuitive and fast admin dashboard. This Smart Conference Room IoT Dashboard leverages Angular 11 and Angular Material to deliver a sleek, high-performance interface for managing IoT devices and room settings. With real-time updates, dynamic charts, and customizable layouts, this dashboard provides a seamless experience for monitoring and controlling smart conference environments. Hosted on GitHub, it offers a robust solution for modern administrative needs.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** March 2021
 - **Project page:** https://keshav.codes/admin-dashboard/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Javascript, Typescript, Angular, Firebase
@@ -20,7 +20,7 @@ A sample admin dashboard for a smart-conference IoT room, built with Angular 11,
 ## Features
 
 - Built on Angular 11 for a high-performance front end
-- UI updates automatically — no page refresh needed
+- UI updates automatically, no page refresh needed
 - Lazy loading: components load only just before the user needs them
 - Google Material Design throughout
 - Adjustable, resizable layout
@@ -86,4 +86,4 @@ Data tables with a detail view:
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt

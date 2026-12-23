@@ -1,8 +1,8 @@
-# Interactive Python GUI for Visualizing Sorting Algorithms
+# Sorting Algorithm Visualizer in Python (PyQt5)
 
-> Dive into the world of sorting algorithms with this Interactive Python GUI, crafted using PyQt5 and Qt-Material. This app provides a visually engaging way to explore and compare various sorting algorithms, featuring real-time graphical representations that make the learning process both intuitive and fun. Ideal for students, educators, and anyone curious about algorithmic behavior, this tool offers a sleek, user-friendly interface that simplifies complex concepts. With easy setup instructions, it's an essential resource for understanding how different sorting algorithms operate and perform.
+> A Python desktop app for visualizing and comparing eight sorting algorithms, including quick, merge, heap and radix sort. Built with PyQt5 and Matplotlib.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** September 2023
 - **Project page:** https://keshav.codes/algorithm-analyzer/ (screenshots and diagrams are on that page)
 - **Tech:** Python, Bash, Git, Jira
@@ -12,6 +12,8 @@
 ---
 
 A desktop GUI built with Python, PyQt5, and Qt-Material for visualizing and comparing how different sorting algorithms behave. It animates each algorithm step by step and charts its performance, making it a hands-on way to build intuition for algorithmic complexity.
+
+It covers eight algorithms: bubble, insertion, selection, merge, quick, heap, counting and radix sort.
 
 ## Screenshots
 
@@ -46,4 +48,4 @@ chmod +x setup app # This will give execute permission to setup and app files
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt

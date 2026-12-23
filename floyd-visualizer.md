@@ -1,28 +1,43 @@
-# Interactive Graph Algorithm Learning Platform
+# Floyd-Warshall Algorithm Visualizer and TSP Simulator
 
-> Imagine a platform where complex graph algorithms come to life. This interactive educational tool, built with Python and Angular, offers real-time visualization of the Floyd-Warshall algorithm and the Travelling Salesman Problem (TSP). It features dynamic graph manipulation, intuitive user interface, and API integration, making learning graph algorithms engaging and accessible. Dive into algorithmic visualization with an easy-to-use interface and explore the full capabilities of this educational platform.
+> An interactive Floyd-Warshall algorithm visualizer. Edit a graph, see the shortest path between any two nodes, and explore the Travelling Salesman Problem.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** November 2023
 - **Project page:** https://keshav.codes/floyd-visualizer/ (screenshots and diagrams are on that page)
 - **Tech:** Python, HTML, CSS, Javascript, Typescript, Angular, Jira
 - **Live demo:** https://floydvisualizer.web.app/
-- **Source:** https://github.com/keshavlingala/FloydSimulation/
+- **Source:** https://github.com/keshavlingala/FloydSimulation
 - **Topics:** python, angular, graphs, network-visualizer, cytoscape, Angular Material, Educational Tool, Learning Tool
 
 ---
+
+> **[Open the visualizer](https://floydvisualizer.web.app/)** and pick two places to see the shortest path between them.
 
 ## Introduction
 
 An interactive learning tool for complex graph algorithms. The goal went beyond an academic requirement: I wanted to blend theory with practice and build something that teaches graph algorithms more effectively than static diagrams ever could.
 
+## How the Floyd-Warshall Algorithm Works
+
+Floyd-Warshall finds the shortest path between **every pair** of nodes in a weighted graph. It starts with a table of direct distances, then asks one question for each node `k`: is going from `i` to `j` through `k` shorter than the best route so far?
+
+```python
+for k in range(n):
+    for i in range(n):
+        for j in range(n):
+            dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j])
+```
+
+Three nested loops make it `O(n³)`. It handles negative edge weights, as long as the graph has no negative cycle. If you only need paths from one starting node and have no negative weights, Dijkstra's algorithm is usually faster.
+
 ## The Inspiration
 
-The project came from wanting to see theoretical concepts come to life. I led a team with diverse skills and backgrounds — not everyone was familiar with all the technologies involved — which made it a strong opportunity to combine technical leadership with hands-on development.
+The project came from wanting to see theoretical concepts come to life. I led a team with diverse skills and backgrounds. Not everyone was familiar with all the technologies involved, which made it a strong opportunity to combine technical leadership with hands-on development.
 
 ## Challenges and Triumphs
 
-The main challenges were handling large datasets, optimizing application performance, and integrating external services. The most satisfying win was designing a genuinely intuitive interface for an inherently complex application — each obstacle pushed me to apply familiar concepts in new ways.
+The main challenges were handling large datasets, optimizing application performance, and integrating external services. The most satisfying win was designing a genuinely intuitive interface for an inherently complex application. Each obstacle pushed me to apply familiar concepts in new ways.
 
 ## Core Features
 
@@ -78,4 +93,4 @@ The main challenges were handling large datasets, optimizing application perform
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt

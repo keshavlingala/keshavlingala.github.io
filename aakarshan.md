@@ -2,7 +2,7 @@
 
 > Imagine a vibrant online community where artists and art enthusiasts come together to share their creativity. Aakarshan Artboard is a dynamic social media platform that bridges the gap between artists and their audience. Designed with sleek Google Material Design, this platform allows you to create an account, upload your artwork, and connect with friends through likes, comments, and shares. Whether you’re on the go or at home, Aakarshan Artboard’s mobile responsiveness and lightning-fast performance ensure a seamless experience. Plus, with push notifications and the option to install it as a Progressive Web App (PWA), you can stay connected to the art community anytime, anywhere.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** June 2019
 - **Project page:** https://keshav.codes/aakarshan/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Bootstrap, Angular, Typescript, Firebase, PWA
@@ -64,10 +64,10 @@ Anyone with an email address can create an account and share images with the res
 
 ### Fast page loads
 
-Dynamic post loading (infinite scrolling), caching, and offline support through the PWA keep things quick — the app loads in under 3 seconds on an average mobile connection.
+Dynamic post loading (infinite scrolling), caching, and offline support through the PWA keep things quick. The app loads in under 3 seconds on an average mobile connection.
 
 *Figure: Speed and Performance*
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt

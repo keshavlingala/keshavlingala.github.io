@@ -1,6 +1,6 @@
-# Keshav Lingala — Senior Software Engineer
+# Keshav Lingala, Senior Software Engineer
 
-> Full-stack engineer building systems that scale — from Angular and React interfaces to Spring Boot and Node services on AWS and Kubernetes.
+> Full-stack engineer building systems that scale, from Angular and React interfaces to Spring Boot and Node services on AWS and Kubernetes.
 
 - **Location:** Dayton, OH, US
 - **Website:** https://keshav.codes
@@ -10,54 +10,44 @@
 
 ## About
 
-Keshav Lingala — Senior Software Engineer based in Dayton, OH. Full-stack engineer building systems that scale, from Angular and React interfaces to Spring Boot, Node and Go services on AWS and Kubernetes. Seven years across banking, big-data and distribution, plus generative-AI and autonomous-agent experiments. Explore 20 shipped projects, skills and experience.
+Keshav Lingala is a Senior Software Engineer based in Dayton, OH. Full-stack engineer building systems that scale, from Angular and React interfaces to Spring Boot, Node and Go services on AWS and Kubernetes. Seven years across banking, big-data and distribution, plus generative-AI and autonomous-agent experiments. Explore 20 shipped projects, skills and experience at Keshav Codes (keshav.codes).
 
 ## Experience
 
 ### Winsupply (current)
 
-- **When:** Jul 2024 — Present
+- **When:** Jul 2024 - Present
 - **Where:** Dayton, Ohio
-- **Roles:** Senior Software Engineer (Full-time, Dec 2024 — Present); Senior Software Developer (Contract, Jul 2024 — Dec 2024)
+- **Roles:** Senior Software Engineer (Full-time, Dec 2024 - Present); Senior Software Developer (Contract, Jul 2024 - Dec 2024)
 - **Stack:** Java, Spring Boot, Angular, IBM Db2
 
 - Building server-side Java systems and Angular interfaces over IBM Db2 for one of the largest distribution networks in the US.
 
-### Swasthomeo (current)
-
-- **When:** Oct 2022 — Present
-- **Where:** Hyderabad, India · Remote
-- **Roles:** Head of Technology (Seasonal, Oct 2022 — Present)
-- **Link:** https://swasthomeo.com
-- **Stack:** Leadership, Full Stack, Product
-
-- Leading technology and product direction for a homeopathy healthcare venture — swasthomeo.com.
-
 ### Dataflake LLC
 
-- **When:** Jan 2024 — Jul 2024
+- **When:** Jan 2024 - Jul 2024
 - **Where:** Mason, Ohio · Hybrid
-- **Roles:** Software Engineer (Contract, Jan 2024 — Jul 2024)
+- **Roles:** Software Engineer (Contract, Jan 2024 - Jul 2024)
 - **Stack:** Kotlin, Kafka, Apache Camel, Java
 
-- Migrated legacy Java applications to Kotlin with clean-code principles — cutting the codebase by 40% and improving maintainability.
+- Migrated legacy Java applications to Kotlin with clean-code principles, cutting the codebase by 40% and improving maintainability.
 - Built Kotlin data pipelines processing millions of shipment orders in under a minute.
 - Implemented Kafka real-time monitoring with automated Slack alerts, reducing data discrepancies by 25%.
 
 ### Cal State University, Fullerton
 
-- **When:** Jul 2023 — Dec 2023
+- **When:** Jul 2023 - Dec 2023
 - **Where:** Fullerton, California
-- **Roles:** Research Assistant (Freelance, Jul 2023 — Dec 2023)
+- **Roles:** Research Assistant (Freelance, Jul 2023 - Dec 2023)
 - **Stack:** Kotlin, Spring Boot, Angular, Docker, PostgreSQL, WebSockets
 
 - Co-authored an IEEE Xplore paper with Prof. Sampson Akwafuo on a full-stack platform for household and academic management.
 
 ### DBS Bank
 
-- **When:** Jul 2021 — Aug 2022
+- **When:** Jul 2021 - Aug 2022
 - **Where:** Hyderabad, India · Hybrid
-- **Roles:** Software Engineer II (Full-time, Jan 2022 — Aug 2022); Software Engineer (Full-time, Jul 2021 — May 2022)
+- **Roles:** Software Engineer II (Full-time, Jan 2022 - Aug 2022); Software Engineer (Full-time, Jul 2021 - May 2022)
 - **Stack:** Java, Spring Boot, Angular, MySQL, Jenkins, OAuth2
 
 - Built the Online Application Opening System (OAOS) in Angular, letting corporations open bank accounts online.
@@ -65,18 +55,18 @@ Keshav Lingala — Senior Software Engineer based in Dayton, OH. Full-stack engi
 
 ### Xebia
 
-- **When:** Feb 2021 — Jul 2021
+- **When:** Feb 2021 - Jul 2021
 - **Where:** Hyderabad, India · Remote
-- **Roles:** Software Engineer (Apprenticeship, Feb 2021 — Jul 2021)
+- **Roles:** Software Engineer (Apprenticeship, Feb 2021 - Jul 2021)
 - **Stack:** Java, Spring Cloud, Angular
 
 - Built end-to-end backend systems with Spring Boot, Spring Cloud and Spring Data JPA for mobile apps.
 
 ### Virtusa
 
-- **When:** Nov 2019 — Nov 2020
+- **When:** Nov 2019 - Nov 2020
 - **Where:** Bengaluru, India · Remote
-- **Roles:** R&D Software Engineer (Apprenticeship, May 2020 — Nov 2020); Angular Developer (Apprenticeship, Nov 2019 — May 2020)
+- **Roles:** R&D Software Engineer (Apprenticeship, May 2020 - Nov 2020); Angular Developer (Apprenticeship, Nov 2019 - May 2020)
 - **Stack:** Angular, Java, TypeScript
 
 - Hit a 100% Angular Lighthouse score via lazy loading and optimized state management.
@@ -84,11 +74,11 @@ Keshav Lingala — Senior Software Engineer based in Dayton, OH. Full-stack engi
 
 ### Earlier roles and communities
 
-- **Aakarshan** — Founder & Developer (2018 — 2021)
-- **Recurse — KMIT Tech Club** — Founding Member (2019 — 2021)
-- **KMIT Cyber Security Club** — Member (2018 — 2020) — https://cyberkmit.github.io
-- **Smart India Hackathon** — Lead Developer (2019)
-- **R&D Dept, KMIT** — R&D Engineer (2018 — 2020)
+- **Aakarshan**: Founder & Developer (2018 - 2021)
+- **Recurse, KMIT Tech Club**: Founding Member (2019 - 2021)
+- **KMIT Cyber Security Club**: Member (2018 - 2020), https://cyberkmit.github.io
+- **Smart India Hackathon**: Lead Developer (2019)
+- **R&D Dept, KMIT**: R&D Engineer (2018 - 2020)
 
 ## Skills
 
@@ -108,46 +98,47 @@ Keshav Lingala — Senior Software Engineer based in Dayton, OH. Full-stack engi
 
 ## Projects
 
-- [Hastkala: A Living Archive Of Indian Handicrafts](https://keshav.codes/hastkala/) — A site for discovering Indian handicrafts and trying them at home, in English and Hindi: 36 crafts, 86 step-by-step activities and a quiz that suggests where to start.
+- [Hastkala: A Living Archive Of Indian Handicrafts](https://keshav.codes/hastkala/): A site for discovering Indian handicrafts and trying them at home, in English and Hindi: 36 crafts, 86 step-by-step activities and a quiz that suggests where to start.
   - Markdown: https://keshav.codes/hastkala.md
-- [finance-bot: Personal Finance That Files Itself](https://keshav.codes/finance-bot/) — Automation for the Firefly III ledger my partner and I share. It imports and categorises our transactions every morning, splits shared spending, builds a dashboard, and answers questions in Telegram.
+- [finance-bot: Personal Finance That Files Itself](https://keshav.codes/finance-bot/): Automation for the Firefly III ledger my partner and I share. It imports and categorises our transactions every morning, splits shared spending, builds a dashboard, and answers questions in Telegram.
   - Markdown: https://keshav.codes/finance-bot.md
-- [Okepage: Print Many Photos on One Page, In Your Browser](https://keshav.codes/okepage/) — A single browser page that lays a pile of photos onto A4 sheets ready to print and cut — for people who just want prints, without the hassle of design tools, word processors or a trip to the photo shop. No accounts, no upload, and it works offline.
+- [Okepage: Print Many Photos on One Page, In Your Browser](https://keshav.codes/okepage/): A single browser page that lays a pile of photos onto A4 sheets ready to print and cut, for people who just want prints, without the hassle of design tools, word processors or a trip to the photo shop. No accounts, no upload, and it works offline.
   - Markdown: https://keshav.codes/okepage.md
-- [beast: A Private AI Cloud I Deploy To From My Phone](https://keshav.codes/homelab/) — A home server in my apartment that runs local AI models, image and video generation, my finance system and my file storage. Every service has its own HTTPS address on my private network, and I manage all of it from my phone.
+- [beast: A Private AI Cloud I Deploy To From My Phone](https://keshav.codes/homelab/): A home server in my apartment that runs local AI models, image and video generation, my finance system and my file storage. Every service has its own HTTPS address on my private network, and I manage all of it from my phone.
   - Markdown: https://keshav.codes/homelab.md
-- [SheetBoard: A Backend-less Kanban Board Built on Google Sheets](https://keshav.codes/sheetboard/) — Imagine a Kanban board where there is no backend, no database, and no vendor lock-in — because every board is simply a Google Sheet that you own. SheetBoard is the serverless evolution of my earlier Kanban Task Manager (Angular 17): the same drag-and-drop board, re-engineered in React 19 so your tasks live in your own Google Drive instead of browser local storage. It is a static single-page app that talks directly to the Google Sheets API from your browser — your access token never leaves the tab and your data never leaves your Drive. Cards drag instantly with optimistic updates and reconcile against the sheet on a five-second poll, columns are stored as per-board data rather than a hardcoded enum, and card ordering uses a sparse-integer scheme that rebalances itself. Built with Vite, React 19, and TypeScript and deployed as nothing but static files, SheetBoard turns a spreadsheet into a real-time, collaborative project board you can open, share, or delete in Google Sheets at any time.
+- [SheetBoard: A Backend-less Kanban Board Built on Google Sheets](https://keshav.codes/sheetboard/): A free Kanban board that runs on Google Sheets. Every board is a spreadsheet in your own Drive, with drag and drop, live sync, no backend and no lock-in.
   - Markdown: https://keshav.codes/sheetboard.md
-- [Kanban Task Manager - Angular 17](https://keshav.codes/mylocaltask/) — Imagine managing your tasks with a sleek, drag-and-drop Kanban board. This dynamic Angular 17 application lets you organize tasks across Backlog, In Progress, and Completed stages. Built in just 2 days, it showcases Angular’s latest features for a modern, responsive UI and includes local storage for simplicity and privacy.
+- [Angular Kanban Board with Drag and Drop (Angular 17 + CDK)](https://keshav.codes/mylocaltask/): A drag-and-drop Kanban board in Angular 17 using the Angular CDK and local storage, with no backend. Includes a live demo, source and a minimal example to copy.
   - Markdown: https://keshav.codes/mylocaltask.md
-- [Interactive Graph Algorithm Learning Platform](https://keshav.codes/floyd-visualizer/) — Imagine a platform where complex graph algorithms come to life. This interactive educational tool, built with Python and Angular, offers real-time visualization of the Floyd-Warshall algorithm and the Travelling Salesman Problem (TSP). It features dynamic graph manipulation, intuitive user interface, and API integration, making learning graph algorithms engaging and accessible. Dive into algorithmic visualization with an easy-to-use interface and explore the full capabilities of this educational platform.
+- [Floyd-Warshall Algorithm Visualizer and TSP Simulator](https://keshav.codes/floyd-visualizer/): An interactive Floyd-Warshall algorithm visualizer. Edit a graph, see the shortest path between any two nodes, and explore the Travelling Salesman Problem.
   - Markdown: https://keshav.codes/floyd-visualizer.md
-- [Interactive Python GUI for Visualizing Sorting Algorithms](https://keshav.codes/algorithm-analyzer/) — Dive into the world of sorting algorithms with this Interactive Python GUI, crafted using PyQt5 and Qt-Material. This app provides a visually engaging way to explore and compare various sorting algorithms, featuring real-time graphical representations that make the learning process both intuitive and fun. Ideal for students, educators, and anyone curious about algorithmic behavior, this tool offers a sleek, user-friendly interface that simplifies complex concepts. With easy setup instructions, it's an essential resource for understanding how different sorting algorithms operate and perform.
+- [Sorting Algorithm Visualizer in Python (PyQt5)](https://keshav.codes/algorithm-analyzer/): A Python desktop app for visualizing and comparing eight sorting algorithms, including quick, merge, heap and radix sort. Built with PyQt5 and Matplotlib.
   - Markdown: https://keshav.codes/algorithm-analyzer.md
-- [BlockVote: Secure Blockchain-Based Voting Application](https://keshav.codes/block-vote/) — Imagine a voting system that’s not only secure but also completely transparent. BlockVote is a revolutionary blockchain-based voting application designed to ensure fair and tamper-proof elections. Built with Angular and Truffle, this app allows users to create and manage voting campaigns, cast votes securely via Metamask, and view results with complete transparency on the blockchain. Every vote is recorded immutably, and results are available for public verification through Etherscan. With features like voiceover support for visually impaired users and multi-language options, BlockVote is designed for accessibility and inclusivity. Whether you're running a small election or a large-scale poll, BlockVote brings trust and efficiency to the voting process.
+- [BlockVote: Secure Blockchain-Based Voting Application](https://keshav.codes/block-vote/): Imagine a voting system that’s not only secure but also completely transparent. BlockVote is a revolutionary blockchain-based voting application designed to ensure fair and tamper-proof elections. Built with Angular and Truffle, this app allows users to create and manage voting campaigns, cast votes securely via Metamask, and view results with complete transparency on the blockchain. Every vote is recorded immutably, and results are available for public verification through Etherscan. With features like voiceover support for visually impaired users and multi-language options, BlockVote is designed for accessibility and inclusivity. Whether you're running a small election or a large-scale poll, BlockVote brings trust and efficiency to the voting process.
   - Markdown: https://keshav.codes/block-vote.md
-- [Real-Time and Batch Processing of Splitwise Data with Big Data Technologies](https://keshav.codes/bigdata/) — This project leverages cutting-edge Big Data technologies to process financial data from Splitwise, both in real-time and batch modes, providing valuable insights with lightning speed. Utilizing a powerful stack that includes Kafka, Spark, Spring Boot, Cassandra, and Docker, this project showcases the seamless integration and real-time processing capabilities of modern Big Data tools. Whether you're tracking shared expenses with friends or analyzing large datasets for business decisions, this system delivers fast, efficient, and scalable solutions.
+- [Real-Time and Batch Processing of Splitwise Data with Big Data Technologies](https://keshav.codes/bigdata/): This project leverages cutting-edge Big Data technologies to process financial data from Splitwise, both in real-time and batch modes, providing valuable insights with lightning speed. Utilizing a powerful stack that includes Kafka, Spark, Spring Boot, Cassandra, and Docker, this project showcases the seamless integration and real-time processing capabilities of modern Big Data tools. Whether you're tracking shared expenses with friends or analyzing large datasets for business decisions, this system delivers fast, efficient, and scalable solutions.
   - Markdown: https://keshav.codes/bigdata.md
-- [Chain Reaction Game with AI: A Minimax Algorithm Challenge](https://keshav.codes/chainreaction/) — Imagine a classic board game with a twist: a strategic challenge powered by advanced AI. Chain Reaction combines Angular 15 and the Minimax algorithm to create a web-based game where players vie for control of the board. With sleek Angular Material design and AI that intelligently counters your moves, this game offers a compelling blend of strategy and technology. Play against friends or test your skills against an AI opponent on a dynamic web platform hosted on Firebase.
+- [Chain Reaction Game: Play Online Against a Minimax AI](https://keshav.codes/chainreaction/): Play the Chain Reaction grid game online against a Minimax AI or a friend. Learn the rules and strategy, and see how the AI works, with full TypeScript source.
   - Markdown: https://keshav.codes/chainreaction.md
-- [Seamless Payment Experience: A Full-Stack Solution](https://keshav.codes/payment-dbs/) — Imagine effortlessly managing all your transactions from a single, intuitive interface. This project delivers a cutting-edge payment portal that seamlessly integrates a sleek Angular front-end with a robust Spring Boot REST API and a MySQL backend. From logging in and making transactions to reviewing your transaction history and analyzing data through dynamic dashboards, this application ensures a smooth, efficient payment experience. Explore the advanced features of this full-stack solution and experience the future of digital payments.
+- [Seamless Payment Experience: A Full-Stack Solution](https://keshav.codes/payment-dbs/): Imagine effortlessly managing all your transactions from a single, intuitive interface. This project delivers a cutting-edge payment portal that seamlessly integrates a sleek Angular front-end with a robust Spring Boot REST API and a MySQL backend. From logging in and making transactions to reviewing your transaction history and analyzing data through dynamic dashboards, this application ensures a smooth, efficient payment experience. Explore the advanced features of this full-stack solution and experience the future of digital payments.
   - Markdown: https://keshav.codes/payment-dbs.md
-- [Bump: Innovative Pothole Management System](https://keshav.codes/bump/) — Imagine a system where managing and fixing potholes is streamlined and efficient. Bump is a cutting-edge pothole management application designed to bridge the gap between citizens, contractors, and government authorities. Built with Angular and Spring Boot, and utilizing AWS and Firebase, Bump allows citizens to report potholes with just a few clicks, including GPS location and photos. Contractors can bid on repair jobs, and the government can oversee the entire process, ensuring timely resolutions. With a Progressive Web App (PWA) design, Bump offers offline capabilities, mobile responsiveness, and a user-friendly interface for all stakeholders. Revolutionize pothole management and improve public infrastructure with Bump.
+- [Bump: Innovative Pothole Management System](https://keshav.codes/bump/): Imagine a system where managing and fixing potholes is streamlined and efficient. Bump is a cutting-edge pothole management application designed to bridge the gap between citizens, contractors, and government authorities. Built with Angular and Spring Boot, and utilizing AWS and Firebase, Bump allows citizens to report potholes with just a few clicks, including GPS location and photos. Contractors can bid on repair jobs, and the government can oversee the entire process, ensuring timely resolutions. With a Progressive Web App (PWA) design, Bump offers offline capabilities, mobile responsiveness, and a user-friendly interface for all stakeholders. Revolutionize pothole management and improve public infrastructure with Bump.
   - Markdown: https://keshav.codes/bump.md
-- [Smart Conference Room IoT Dashboard](https://keshav.codes/admin-dashboard/) — Imagine managing a high-tech conference room with an intuitive and fast admin dashboard. This Smart Conference Room IoT Dashboard leverages Angular 11 and Angular Material to deliver a sleek, high-performance interface for managing IoT devices and room settings. With real-time updates, dynamic charts, and customizable layouts, this dashboard provides a seamless experience for monitoring and controlling smart conference environments. Hosted on GitHub, it offers a robust solution for modern administrative needs.
+- [Smart Conference Room IoT Dashboard](https://keshav.codes/admin-dashboard/): Imagine managing a high-tech conference room with an intuitive and fast admin dashboard. This Smart Conference Room IoT Dashboard leverages Angular 11 and Angular Material to deliver a sleek, high-performance interface for managing IoT devices and room settings. With real-time updates, dynamic charts, and customizable layouts, this dashboard provides a seamless experience for monitoring and controlling smart conference environments. Hosted on GitHub, it offers a robust solution for modern administrative needs.
   - Markdown: https://keshav.codes/admin-dashboard.md
-- [Synopsis: Effortless Summarization and Highlighting Chrome Extension](https://keshav.codes/synopsis/) — Imagine transforming lengthy articles, documents, or webpages into concise summaries with just a click. The Synopsis Chrome Extension does just that, leveraging advanced NLP and machine learning to automatically highlight key points and generate succinct summaries. Perfect for anyone needing quick insights or detailed overviews, this tool enhances your browsing experience by distilling information and emphasizing essential content.
+- [Synopsis: Effortless Summarization and Highlighting Chrome Extension](https://keshav.codes/synopsis/): Imagine transforming lengthy articles, documents, or webpages into concise summaries with just a click. The Synopsis Chrome Extension does just that, leveraging advanced NLP and machine learning to automatically highlight key points and generate succinct summaries. Perfect for anyone needing quick insights or detailed overviews, this tool enhances your browsing experience by distilling information and emphasizing essential content.
   - Markdown: https://keshav.codes/synopsis.md
-- [Telegram NLP ChatBot with Node.js](https://keshav.codes/edithminibot/) — Imagine a Telegram chatbot that not only tells jokes and provides weather updates but also fetches audio from YouTube. This Telegram NLP ChatBot is built with Node.js and integrates DialogFlow for natural language processing. It features functionalities such as fetching movie details, searching YouTube videos, and converting YouTube content to MP3. Easily interact with the bot via commands and enjoy a seamless experience in managing various tasks through Telegram.
+- [Telegram NLP ChatBot with Node.js](https://keshav.codes/edithminibot/): Imagine a Telegram chatbot that not only tells jokes and provides weather updates but also fetches audio from YouTube. This Telegram NLP ChatBot is built with Node.js and integrates DialogFlow for natural language processing. It features functionalities such as fetching movie details, searching YouTube videos, and converting YouTube content to MP3. Easily interact with the bot via commands and enjoy a seamless experience in managing various tasks through Telegram.
   - Markdown: https://keshav.codes/edithminibot.md
-- [Dynamic Timeline for Angular: angular2-timeline](https://keshav.codes/angular2-timeline/) — Build visually compelling timelines effortlessly with angular2-timeline—a CSS-based Angular library designed to display dynamic data in a sleek, customizable timeline view. Tailor the design and colors of each timeline item to suit your application's style, ensuring that your content stands out. Perfect for creating responsive timelines that look great on any device, this library offers simple installation and intuitive usage to streamline your development process. Elevate your Angular projects with a timeline component that’s both powerful and easy to implement.
+- [Angular Timeline Component: angular2-timeline](https://keshav.codes/angular2-timeline/): A responsive Angular timeline component with custom dot colors. Covers the angular2-timeline npm library and a small standalone version to copy for Angular 17+.
   - Markdown: https://keshav.codes/angular2-timeline.md
-- [Aakarshan Artboard: A Social Media Hub for Artists](https://keshav.codes/aakarshan/) — Imagine a vibrant online community where artists and art enthusiasts come together to share their creativity. Aakarshan Artboard is a dynamic social media platform that bridges the gap between artists and their audience. Designed with sleek Google Material Design, this platform allows you to create an account, upload your artwork, and connect with friends through likes, comments, and shares. Whether you’re on the go or at home, Aakarshan Artboard’s mobile responsiveness and lightning-fast performance ensure a seamless experience. Plus, with push notifications and the option to install it as a Progressive Web App (PWA), you can stay connected to the art community anytime, anywhere.
+- [Aakarshan Artboard: A Social Media Hub for Artists](https://keshav.codes/aakarshan/): Imagine a vibrant online community where artists and art enthusiasts come together to share their creativity. Aakarshan Artboard is a dynamic social media platform that bridges the gap between artists and their audience. Designed with sleek Google Material Design, this platform allows you to create an account, upload your artwork, and connect with friends through likes, comments, and shares. Whether you’re on the go or at home, Aakarshan Artboard’s mobile responsiveness and lightning-fast performance ensure a seamless experience. Plus, with push notifications and the option to install it as a Progressive Web App (PWA), you can stay connected to the art community anytime, anywhere.
   - Markdown: https://keshav.codes/aakarshan.md
-- [Collaborative Student Hub: The Ultimate Zonal Dashboard](https://keshav.codes/seeinghome/) — Imagine a dynamic platform where students collaborate effortlessly, stay updated, and manage their academic lives in one place. This project brings that vision to life with a vibrant Angular-based dashboard integrated with Google Firebase and Bootstrap. Whether you're posting updates, managing events, tackling quizzes, or sharing status updates, this platform is designed for seamless interaction and collaboration. Awarded 2nd place in the Scholar Jet Wayfair competition, this dashboard revolutionizes student engagement with intuitive features and a user-friendly interface.
+- [Collaborative Student Hub: The Ultimate Zonal Dashboard](https://keshav.codes/seeinghome/): Imagine a dynamic platform where students collaborate effortlessly, stay updated, and manage their academic lives in one place. This project brings that vision to life with a vibrant Angular-based dashboard integrated with Google Firebase and Bootstrap. Whether you're posting updates, managing events, tackling quizzes, or sharing status updates, this platform is designed for seamless interaction and collaboration. Awarded 2nd place in the Scholar Jet Wayfair competition, this dashboard revolutionizes student engagement with intuitive features and a user-friendly interface.
   - Markdown: https://keshav.codes/seeinghome.md
-- [Havmor Movies: Your Free Torrent Movie Hub](https://keshav.codes/havmor-movies/) — Imagine a dynamic movie app that keeps you updated with the latest YIFY torrents. Havmor Movies, inspired by Popcorn Time 🍿, offers a seamless experience to browse and download free movies using the open-source Popcorn Times API. With automatic updates from the YIFY database and detailed movie information from OMDB API 🧠, this Angular-based web app provides a hassle-free way to enjoy the latest films. Note: This app is no longer operational.
+- [Havmor Movies: Your Free Torrent Movie Hub](https://keshav.codes/havmor-movies/): Imagine a dynamic movie app that keeps you updated with the latest YIFY torrents. Havmor Movies, inspired by Popcorn Time 🍿, offers a seamless experience to browse and download free movies using the open-source Popcorn Times API. With automatic updates from the YIFY database and detailed movie information from OMDB API 🧠, this Angular-based web app provides a hassle-free way to enjoy the latest films. Note: This app is no longer operational.
   - Markdown: https://keshav.codes/havmor-movies.md
+- [Swasthomeo: Clinic Website](https://swasthomeo.com): Personal project: designed and built the website for a friend's homeopathy clinic in Hyderabad, India.
 
 ---
 
@@ -157,7 +148,7 @@ Keshav Lingala — Senior Software Engineer based in Dayton, OH. Full-stack engi
 
 > A site for discovering Indian handicrafts and trying them at home, in English and Hindi: 36 crafts, 86 step-by-step activities and a quiz that suggests where to start.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** October 2026
 - **Project page:** https://keshav.codes/hastkala/ (screenshots and diagrams are on that page)
 - **Tech:** React, Typescript, Postgresql, Firebase, Github Actions, PWA, ComfyUI, Supabase, Vite, i18next, Gemini
@@ -210,7 +201,7 @@ Community posts, workshop booking and artisan profiles are built but hidden unti
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
@@ -218,7 +209,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > Automation for the Firefly III ledger my partner and I share. It imports and categorises our transactions every morning, splits shared spending, builds a dashboard, and answers questions in Telegram.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** August 2026
 - **Project page:** https://keshav.codes/finance-bot/ (screenshots and diagrams are on that page)
 - **Tech:** Python, Postgresql, Docker, Neural Networks, Bash, SQLite, Telegram, Firefly III
@@ -278,15 +269,15 @@ It runs on my own hardware, so our financial data never leaves the house.
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
 # Okepage: Print Many Photos on One Page, In Your Browser
 
-> A single browser page that lays a pile of photos onto A4 sheets ready to print and cut — for people who just want prints, without the hassle of design tools, word processors or a trip to the photo shop. No accounts, no upload, and it works offline.
+> A single browser page that lays a pile of photos onto A4 sheets ready to print and cut, for people who just want prints, without the hassle of design tools, word processors or a trip to the photo shop. No accounts, no upload, and it works offline.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** August 2026
 - **Project page:** https://keshav.codes/okepage/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Javascript, PWA, Github Actions
@@ -296,21 +287,21 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 ---
 
-> Live: [okepage.keshav.codes](https://okepage.keshav.codes) — drop a few photos in; nothing is uploaded anywhere.
+> Live: [okepage.keshav.codes](https://okepage.keshav.codes). Drop a few photos in; nothing is uploaded anywhere.
 
 ## The Problem
 
 You have twenty photos and you want them on paper, several to a sheet, cut apart afterwards. Every route to that is annoying: a trip to the photo shop, a subscription design tool, or half an hour dragging images into a word processor that thinks in inches and margins you cannot see.
 
-**Okepage** (ఒకేపేజీ — *"just one page"*) is for people who don't want any of that. It isn't a photo editor or a layout tool — it does the one job of getting photos onto printable sheets. Drop them in, choose how many fit on an A4 page, print. No accounts, no formatting, no upload.
+**Okepage** (ఒకేపేజీ, *"just one page"*) is for people who don't want any of that. It isn't a photo editor or a layout tool. It does the one job of getting photos onto printable sheets. Drop them in, choose how many fit on an A4 page, print. No accounts, no formatting, no upload.
 
-*Figure: The drop zone — the whole window accepts a drop*
+*Figure: The drop zone: the whole window accepts a drop*
 
 ## How It Works
 
 The whole interaction is four decisions, numbered down the sidebar in the order you make them: **orientation → photos per page → cutting and spacing → the one photo you're adjusting**. Nothing else is on screen.
 
-**Auto** is the preset I use most — it derives the grid from the photo count and the page's aspect ratio, then drops any row or column that would come out empty, so five photos don't print with a blank sixth cell.
+**Auto** is the preset I use most. It derives the grid from the photo count and the page's aspect ratio, then drops any row or column that would come out empty, so five photos don't print with a blank sixth cell.
 
 Telugu is the default language, not a translation afterthought. The people I built this for read Telugu first, so it opens in Telugu with English one click away.
 
@@ -318,27 +309,27 @@ Telugu is the default language, not a translation afterthought. The people I bui
 
 ### Millimetres, not pixels
 
-A printer thinks in millimetres, so the layout module does too — given the settings and a photo count it returns the grid, printable area, cell size, gaps and page count in mm. Those numbers go into CSS custom properties, so the same code drives the screen preview and the printed sheet.
+A printer thinks in millimetres, so the layout module does too. Given the settings and a photo count it returns the grid, printable area, cell size, gaps and page count in mm. Those numbers go into CSS custom properties, so the same code drives the screen preview and the printed sheet.
 
 Printing is where tools like this usually fall apart, because the preview is a scaled-down transform and the printer doesn't care about your transform. A `@media print` block strips the transform and every layout wrapper so each sheet prints at its true size, and an `@page` rule is rewritten on each render so the print dialog already has the right paper and orientation.
 
-*Figure: Landscape A4, four per page, one photo selected for cropping — the English UI*
+*Figure: Landscape A4, four per page, one photo selected for cropping, in the English UI*
 
 ## Constraints I Kept
 
 - **No backend, ever.** Photos are read as blob URLs in the browser and are gone when the tab closes. Only the layout settings persist, in `localStorage`.
-- **No framework, bundler or npm packages.** Five plain scripts loaded as ordered `<script>` tags — which also means it runs straight from a `file://` URL, so a downloaded folder works with no server at all.
-- **Works with no internet.** A hand-written service worker precaches every file, making it an installable PWA. Updates deliberately wait for a click instead of calling `skipWaiting()` — for a tool whose job ends in a print dialog, swapping the app out mid-print is exactly what you must not do.
+- **No framework, bundler or npm packages.** Five plain scripts loaded as ordered `<script>` tags, which also means it runs straight from a `file://` URL, so a downloaded folder works with no server at all.
+- **Works with no internet.** A hand-written service worker precaches every file, making it an installable PWA. Updates deliberately wait for a click instead of calling `skipWaiting()`. For a tool whose job ends in a print dialog, swapping the app out mid-print is exactly what you must not do.
 
 Deployment is a GitHub Action that hands the repo to `wrangler`, which uploads it to Cloudflare Workers static assets. There's no build command, because there's nothing to build.
 
 ## What I Took From It
 
-The interesting constraint wasn't technical, it was editorial: every feature that would have made this a "photo editor" was left out. No filters, no templates, no login, no cloud library. What's left loads instantly, works on a laptop with no internet, and can be explained to a parent in one sentence — in their own language.
+The interesting constraint wasn't technical, it was editorial: every feature that would have made this a "photo editor" was left out. No filters, no templates, no login, no cloud library. What's left loads instantly, works on a laptop with no internet, and can be explained to a parent in one sentence, in their own language.
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
@@ -346,7 +337,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > A home server in my apartment that runs local AI models, image and video generation, my finance system and my file storage. Every service has its own HTTPS address on my private network, and I manage all of it from my phone.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** July 2026
 - **Project page:** https://keshav.codes/homelab/ (screenshots and diagrams are on that page)
 - **Tech:** Docker, Bash, Python, Ollama, ComfyUI, Anthropic, Git, Ubuntu, Tailscale, Caddy, AdGuard Home, NVIDIA, Samba, LVM
@@ -436,15 +427,15 @@ The whole machine is set up by numbered, idempotent shell scripts, so rebuilding
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
 # SheetBoard: A Backend-less Kanban Board Built on Google Sheets
 
-> Imagine a Kanban board where there is no backend, no database, and no vendor lock-in — because every board is simply a Google Sheet that you own. SheetBoard is the serverless evolution of my earlier Kanban Task Manager (Angular 17): the same drag-and-drop board, re-engineered in React 19 so your tasks live in your own Google Drive instead of browser local storage. It is a static single-page app that talks directly to the Google Sheets API from your browser — your access token never leaves the tab and your data never leaves your Drive. Cards drag instantly with optimistic updates and reconcile against the sheet on a five-second poll, columns are stored as per-board data rather than a hardcoded enum, and card ordering uses a sparse-integer scheme that rebalances itself. Built with Vite, React 19, and TypeScript and deployed as nothing but static files, SheetBoard turns a spreadsheet into a real-time, collaborative project board you can open, share, or delete in Google Sheets at any time.
+> A free Kanban board that runs on Google Sheets. Every board is a spreadsheet in your own Drive, with drag and drop, live sync, no backend and no lock-in.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** May 2026
 - **Project page:** https://keshav.codes/sheetboard/ (screenshots and diagrams are on that page)
 - **Tech:** Typescript, React, Firebase, Google Cloud, Github Actions, Kanban
@@ -454,7 +445,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 ---
 
-> Live demo: https://sheetbo.web.app — sign in with any Google account; a board is created in *your* Drive.
+> Live demo: https://sheetbo.web.app (sign in with any Google account; a board is created in *your* Drive).
 
 ## ABSTRACT
 
@@ -462,35 +453,35 @@ SheetBoard is a Kanban board with a deliberately radical constraint: **there is 
 
 ## The Idea
 
-SheetBoard started as a re-engineering of my earlier [Kanban Task Manager (Angular 17)](/mylocaltask). That project nailed the drag-and-drop board experience but kept everything in browser local storage, so a board lived and died on a single device. SheetBoard keeps the same interaction model and swaps local storage for a Google Sheet — making the very same board portable, shareable, and durable without introducing a server.
+SheetBoard started as a re-engineering of my earlier [Kanban Task Manager (Angular 17)](/mylocaltask/). That project nailed the drag-and-drop board experience but kept everything in browser local storage, so a board lived and died on a single device. SheetBoard keeps the same interaction model and swaps local storage for a Google Sheet, making the very same board portable, shareable, and durable without introducing a server.
 
-Most task boards ask you to trust a company with your data forever. SheetBoard inverts that: the spreadsheet *is* the product's database, and it already lives somewhere the user controls. A board can be opened, edited, shared, or deleted directly in Google Sheets at any time — SheetBoard never brokers who can see it. The app requests only the minimal `drive.file` OAuth scope, which grants per-file access exclusively to spreadsheets the app created or that the user explicitly picked through the Google Picker, never the rest of the user's Drive.
+Most task boards ask you to trust a company with your data forever. SheetBoard inverts that: the spreadsheet *is* the product's database, and it already lives somewhere the user controls. A board can be opened, edited, shared, or deleted directly in Google Sheets at any time. SheetBoard never brokers who can see it. The app requests only the minimal `drive.file` OAuth scope, which grants per-file access exclusively to spreadsheets the app created or that the user explicitly picked through the Google Picker, never the rest of the user's Drive.
 
-*Figure: The SheetBoard Kanban board — cards across columns with drag-and-drop*
+*Figure: The SheetBoard Kanban board: cards across columns with drag-and-drop*
 
 ## How It Works
 
 ### No backend, browser-native auth
 
-Authentication uses the Google Identity Services (GSI) token model — no redirect URIs, no auth server, no session cookie. The browser obtains a short-lived access token and every Google Sheets request is made client-side. There is no API layer to deploy or scale because there is no API layer at all; the "backend" is Google's own Sheets and Drive APIs.
+Authentication uses the Google Identity Services (GSI) token model: no redirect URIs, no auth server, no session cookie. The browser obtains a short-lived access token and every Google Sheets request is made client-side. There is no API layer to deploy or scale because there is no API layer at all; the "backend" is Google's own Sheets and Drive APIs.
 
 *Figure: Google sign-in and the drive.file consent screen*
 
 ### The spreadsheet *is* the database
 
-A SheetBoard board is a spreadsheet with two tabs. The **`tasks`** tab has one task per row with columns for `id`, `title`, `column`, `order`, `starred`, `description`, and audit timestamps. A second **`_meta`** tab holds key/value configuration — the schema version, board title, creation time, template, and a JSON blob describing the board's columns.
+A SheetBoard board is a spreadsheet with two tabs. The **`tasks`** tab has one task per row with columns for `id`, `title`, `column`, `order`, `starred`, `description`, and audit timestamps. A second **`_meta`** tab holds key/value configuration: the schema version, board title, creation time, template, and a JSON blob describing the board's columns.
 
 Crucially, **columns are per-board data, not a hardcoded enum.** The set of columns lives in a single `_meta` cell, so every board can define its own workflow; legacy boards without that cell fall back to a default Kanban layout for backward compatibility, and an in-app schema warning can repair an older spreadsheet in place.
 
-*Figure: The board next to its underlying Google Sheet — the spreadsheet is the database*
+*Figure: The board next to its underlying Google Sheet: the spreadsheet is the database*
 
 ### Optimistic updates with polling reconciliation
 
-Every edit applies to the UI instantly and the sheet write happens in the background. The board query re-fetches on a five-second poll, which reconciles steady state and surfaces edits made by collaborators directly in Google Sheets. A subtle but important design decision: mutations deliberately do **not** force an immediate refetch on success — Google Sheets has read-after-write consistency lag, and an eager refetch would race that lag and visibly revert a card the user just moved. Trusting the optimistic state and letting the poll reconcile produces a UI that feels instant *and* stays correct.
+Every edit applies to the UI instantly and the sheet write happens in the background. The board query re-fetches on a five-second poll, which reconciles steady state and surfaces edits made by collaborators directly in Google Sheets. A subtle but important design decision: mutations deliberately do **not** force an immediate refetch on success. Google Sheets has read-after-write consistency lag, and an eager refetch would race that lag and visibly revert a card the user just moved. Trusting the optimistic state and letting the poll reconcile produces a UI that feels instant *and* stays correct.
 
 ### Self-rebalancing card order
 
-Card position is stored as a sparse integer with large gaps between values, so reordering a card normally means writing a single new `order` value rather than rewriting an entire column. When two cards get squeezed too close for a clean midpoint, the drag path rebalances the whole column in one batched write instead of writing a colliding value — keeping ordering stable without a fragile floating-point scheme.
+Card position is stored as a sparse integer with large gaps between values, so reordering a card normally means writing a single new `order` value rather than rewriting an entire column. When two cards get squeezed too close for a clean midpoint, the drag path rebalances the whole column in one batched write instead of writing a colliding value, keeping ordering stable without a fragile floating-point scheme.
 
 *Figure: Boards home and the Google Picker entry screen*
 
@@ -500,27 +491,27 @@ SheetBoard is built with **Vite, React 19, and TypeScript**, styled with **Tailw
 
 ## Privacy & Security
 
-The security story is the architecture: **tokens stay in the browser, spreadsheets stay in the user's Drive, and there is no server.** The browser-side Google credentials are public by design (as is correct for a browser OAuth client) and the API key is restricted by HTTP referrer and locked to the Google Picker API. Because the app only ever holds the `drive.file` scope, it is structurally incapable of touching files the user did not create or explicitly choose — the principle of least privilege enforced by Google itself rather than by a backend the user has to trust.
+The security story is the architecture: **tokens stay in the browser, spreadsheets stay in the user's Drive, and there is no server.** The browser-side Google credentials are public by design (as is correct for a browser OAuth client) and the API key is restricted by HTTP referrer and locked to the Google Picker API. Because the app only ever holds the `drive.file` scope, it is structurally incapable of touching files the user did not create or explicitly choose. This is the principle of least privilege enforced by Google itself rather than by a backend the user has to trust.
 
 ## Deployment
 
-Being nothing but static files, SheetBoard can be hosted anywhere. It deploys to **Firebase Hosting** (free `*.web.app` domain, global CDN, SPA rewrite) with an SPA fallback so client-side routing works, and continuous deployment is wired through **GitHub Actions** — merges to the main branch build and ship automatically, and pull requests get preview deploys. Any static host (Cloudflare Pages, Netlify, GitHub Pages) works identically: build, add a SPA rewrite, and allowlist the deployed origin in Google Cloud.
+Being nothing but static files, SheetBoard can be hosted anywhere. It deploys to **Firebase Hosting** (free `*.web.app` domain, global CDN, SPA rewrite) with an SPA fallback so client-side routing works, and continuous deployment is wired through **GitHub Actions**: merges to the main branch build and ship automatically, and pull requests get preview deploys. Any static host (Cloudflare Pages, Netlify, GitHub Pages) works identically: build, add a SPA rewrite, and allowlist the deployed origin in Google Cloud.
 
 ## Conclusion
 
-SheetBoard demonstrates that a genuinely useful, real-time, collaborative product can be built with **zero backend infrastructure** by treating a user-owned Google Sheet as the database. The result is a Kanban board with no servers to run, no database bills, no data-ownership questions, and no lock-in — the user can walk away with their data because their data was never anywhere else. It is a study in how thoughtful constraints (frontend-only, least-privilege scope, optimistic-with-poll sync, self-rebalancing order) can add up to an experience that feels like a polished SaaS app while remaining radically simple and private.
+SheetBoard demonstrates that a genuinely useful, real-time, collaborative product can be built with **zero backend infrastructure** by treating a user-owned Google Sheet as the database. The result is a Kanban board with no servers to run, no database bills, no data-ownership questions, and no lock-in. The user can walk away with their data because their data was never anywhere else. It is a study in how thoughtful constraints (frontend-only, least-privilege scope, optimistic-with-poll sync, self-rebalancing order) can add up to an experience that feels like a polished SaaS app while remaining radically simple and private.
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
-# Kanban Task Manager - Angular 17
+# Angular Kanban Board with Drag and Drop (Angular 17 + CDK)
 
-> Imagine managing your tasks with a sleek, drag-and-drop Kanban board. This dynamic Angular 17 application lets you organize tasks across Backlog, In Progress, and Completed stages. Built in just 2 days, it showcases Angular’s latest features for a modern, responsive UI and includes local storage for simplicity and privacy.
+> A drag-and-drop Kanban board in Angular 17 using the Angular CDK and local storage, with no backend. Includes a live demo, source and a minimal example to copy.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** April 2024
 - **Project page:** https://keshav.codes/mylocaltask/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Angular, Typescript, Firebase, Github Actions
@@ -530,13 +521,15 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 ---
 
-> This project later evolved into [SheetBoard](/sheetboard) — the same drag-and-drop board, re-engineered in React with each board backed by a Google Sheet instead of browser local storage.
+> This project later evolved into [SheetBoard](/sheetboard/): the same drag-and-drop board, re-engineered in React with each board backed by a Google Sheet instead of browser local storage.
+
+An Angular Kanban board with three columns, drag and drop between them, and no backend. [Try the live demo](https://mylocaltask.web.app) or read the [source on GitHub](https://github.com/keshavlingala/mylocaltask).
 
 ### Key Features
 
 - Built on Angular 17, using its latest features for a modern, responsive UI
 - Angular CDK Drag and Drop for smooth task management
-- Database-free architecture — tasks are stored locally in the browser, keeping data private
+- Database-free architecture: tasks are stored locally in the browser, keeping data private
 - Intuitive task creation, updating, and deletion
 
 ### Technologies Used
@@ -553,11 +546,97 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > I wanted my own task-management tool that was simple, intuitive, and visually appealing. This project let me experiment with Angular 17's latest features and build something genuinely pleasant to use every day.
 
+## How to Build a Kanban Board in Angular
+
+The Angular CDK does the hard part. `@angular/cdk/drag-drop` handles pointer events, previews and sorting, so a working board comes down to three directives and one method:
+
+- **`cdkDropList`** marks each column as a place cards can land.
+- **`cdkDrag`** makes each card draggable.
+- **`cdkDropListGroup`** connects the columns, so cards can move between them.
+
+Install the CDK with `npm i @angular/cdk`. This is the smallest complete version, as one standalone component for Angular 17 and up:
+
+```typescript
+import {Component} from '@angular/core';
+import {CdkDrag, CdkDragDrop, CdkDropList, CdkDropListGroup, moveItemInArray, transferArrayItem} from '@angular/cdk/drag-drop';
+
+interface Task { id: number; title: string; }
+
+@Component({
+  selector: 'app-board',
+  standalone: true,
+  imports: [CdkDropListGroup, CdkDropList, CdkDrag],
+  template: `
+    <div class="board" cdkDropListGroup>
+      @for (column of columns; track column.name) {
+        <section>
+          <h2>{{ column.name }}</h2>
+          <div class="tasks" cdkDropList [cdkDropListData]="column.tasks" (cdkDropListDropped)="drop($event)">
+            @for (task of column.tasks; track task.id) {
+              <div class="task" cdkDrag>{{ task.title }}</div>
+            }
+          </div>
+        </section>
+      }
+    </div>
+  `,
+  styles: [`
+    .board { display: flex; gap: 16px; }
+    section { flex: 1; }
+    .tasks { min-height: 120px; }
+  `],
+})
+export class BoardComponent {
+  columns: {name: string; tasks: Task[]}[] = [
+    {name: 'Backlog', tasks: [{id: 1, title: 'Write the docs'}]},
+    {name: 'In Progress', tasks: [{id: 2, title: 'Build the board'}]},
+    {name: 'Completed', tasks: []},
+  ];
+
+  drop(event: CdkDragDrop<Task[]>) {
+    if (event.previousContainer === event.container) {
+      moveItemInArray(event.container.data, event.previousIndex, event.currentIndex);
+    } else {
+      transferArrayItem(event.previousContainer.data, event.container.data, event.previousIndex, event.currentIndex);
+    }
+  }
+}
+```
+
+`moveItemInArray` reorders a card inside its column, and `transferArrayItem` moves it to another one. The `min-height` on the column matters: without it an empty column collapses, and there is nothing left to drop onto.
+
+### Connecting Columns by Hand
+
+My app names each list and connects them explicitly instead of using a group. It takes more markup, but it lets you control which moves are allowed, such as blocking Backlog from going straight to Completed:
+
+```html
+<div
+  cdkDropList
+  #backlogList="cdkDropList"
+  [cdkDropListConnectedTo]="[todoList, doneList]"
+  [cdkDropListData]="data.backlog"
+  (cdkDropListDropped)="drop($event)">
+```
+
+### Saving the Board Without a Backend
+
+Every change goes through one service. It holds the board in a `BehaviorSubject` and writes it to `localStorage` each time it updates, so a refresh brings everything back:
+
+```typescript
+this._data.asObservable().subscribe({
+  next: (data) => {
+    localStorage.setItem('taskData', JSON.stringify(data))
+  },
+})
+```
+
+The catch is that the board lives in one browser on one device. Fixing that is what led to [SheetBoard](/sheetboard/).
+
 # Screenshots
 
 ### Home Screen
 
-Create, update, and delete tasks in a Kanban-style layout — complete with a trash bin for deleted tasks and the ability to export tasks as a JSON file.
+Create, update, and delete tasks in a Kanban-style layout, complete with a trash bin for deleted tasks and the ability to export tasks as a JSON file.
 
 *Figure: Home Screen*
 
@@ -577,35 +656,50 @@ Organize tasks across stages with drag-and-drop.
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
-# Interactive Graph Algorithm Learning Platform
+# Floyd-Warshall Algorithm Visualizer and TSP Simulator
 
-> Imagine a platform where complex graph algorithms come to life. This interactive educational tool, built with Python and Angular, offers real-time visualization of the Floyd-Warshall algorithm and the Travelling Salesman Problem (TSP). It features dynamic graph manipulation, intuitive user interface, and API integration, making learning graph algorithms engaging and accessible. Dive into algorithmic visualization with an easy-to-use interface and explore the full capabilities of this educational platform.
+> An interactive Floyd-Warshall algorithm visualizer. Edit a graph, see the shortest path between any two nodes, and explore the Travelling Salesman Problem.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** November 2023
 - **Project page:** https://keshav.codes/floyd-visualizer/ (screenshots and diagrams are on that page)
 - **Tech:** Python, HTML, CSS, Javascript, Typescript, Angular, Jira
 - **Live demo:** https://floydvisualizer.web.app/
-- **Source:** https://github.com/keshavlingala/FloydSimulation/
+- **Source:** https://github.com/keshavlingala/FloydSimulation
 - **Topics:** python, angular, graphs, network-visualizer, cytoscape, Angular Material, Educational Tool, Learning Tool
 
 ---
+
+> **[Open the visualizer](https://floydvisualizer.web.app/)** and pick two places to see the shortest path between them.
 
 ## Introduction
 
 An interactive learning tool for complex graph algorithms. The goal went beyond an academic requirement: I wanted to blend theory with practice and build something that teaches graph algorithms more effectively than static diagrams ever could.
 
+## How the Floyd-Warshall Algorithm Works
+
+Floyd-Warshall finds the shortest path between **every pair** of nodes in a weighted graph. It starts with a table of direct distances, then asks one question for each node `k`: is going from `i` to `j` through `k` shorter than the best route so far?
+
+```python
+for k in range(n):
+    for i in range(n):
+        for j in range(n):
+            dist[i][j] = min(dist[i][j], dist[i][k] + dist[k][j])
+```
+
+Three nested loops make it `O(n³)`. It handles negative edge weights, as long as the graph has no negative cycle. If you only need paths from one starting node and have no negative weights, Dijkstra's algorithm is usually faster.
+
 ## The Inspiration
 
-The project came from wanting to see theoretical concepts come to life. I led a team with diverse skills and backgrounds — not everyone was familiar with all the technologies involved — which made it a strong opportunity to combine technical leadership with hands-on development.
+The project came from wanting to see theoretical concepts come to life. I led a team with diverse skills and backgrounds. Not everyone was familiar with all the technologies involved, which made it a strong opportunity to combine technical leadership with hands-on development.
 
 ## Challenges and Triumphs
 
-The main challenges were handling large datasets, optimizing application performance, and integrating external services. The most satisfying win was designing a genuinely intuitive interface for an inherently complex application — each obstacle pushed me to apply familiar concepts in new ways.
+The main challenges were handling large datasets, optimizing application performance, and integrating external services. The most satisfying win was designing a genuinely intuitive interface for an inherently complex application. Each obstacle pushed me to apply familiar concepts in new ways.
 
 ## Core Features
 
@@ -661,15 +755,15 @@ The main challenges were handling large datasets, optimizing application perform
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
-# Interactive Python GUI for Visualizing Sorting Algorithms
+# Sorting Algorithm Visualizer in Python (PyQt5)
 
-> Dive into the world of sorting algorithms with this Interactive Python GUI, crafted using PyQt5 and Qt-Material. This app provides a visually engaging way to explore and compare various sorting algorithms, featuring real-time graphical representations that make the learning process both intuitive and fun. Ideal for students, educators, and anyone curious about algorithmic behavior, this tool offers a sleek, user-friendly interface that simplifies complex concepts. With easy setup instructions, it's an essential resource for understanding how different sorting algorithms operate and perform.
+> A Python desktop app for visualizing and comparing eight sorting algorithms, including quick, merge, heap and radix sort. Built with PyQt5 and Matplotlib.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** September 2023
 - **Project page:** https://keshav.codes/algorithm-analyzer/ (screenshots and diagrams are on that page)
 - **Tech:** Python, Bash, Git, Jira
@@ -679,6 +773,8 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 ---
 
 A desktop GUI built with Python, PyQt5, and Qt-Material for visualizing and comparing how different sorting algorithms behave. It animates each algorithm step by step and charts its performance, making it a hands-on way to build intuition for algorithmic complexity.
+
+It covers eight algorithms: bubble, insertion, selection, merge, quick, heap, counting and radix sort.
 
 ## Screenshots
 
@@ -713,7 +809,7 @@ chmod +x setup app # This will give execute permission to setup and app files
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
@@ -721,7 +817,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > Imagine a voting system that’s not only secure but also completely transparent. BlockVote is a revolutionary blockchain-based voting application designed to ensure fair and tamper-proof elections. Built with Angular and Truffle, this app allows users to create and manage voting campaigns, cast votes securely via Metamask, and view results with complete transparency on the blockchain. Every vote is recorded immutably, and results are available for public verification through Etherscan. With features like voiceover support for visually impaired users and multi-language options, BlockVote is designed for accessibility and inclusivity. Whether you're running a small election or a large-scale poll, BlockVote brings trust and efficiency to the voting process.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** May 2023
 - **Project page:** https://keshav.codes/block-vote/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Javascript, Typescript, Angular, Firebase
@@ -738,7 +834,7 @@ Secure and transparent elections, implemented as a blockchain-based voting syste
 
 Any user can create a voting campaign. The user who creates a campaign becomes its owner and is the only one who can modify it or add candidates. To participate, voters install Metamask as their blockchain wallet and connect to the appropriate network; users with voting rights can then cast their vote.
 
-The campaign owner can mark a campaign inactive once voting is complete, after which no further votes can be cast. Every campaign and candidate has a unique blockchain address, so results are fully transparent — anyone can view the votes and the winner, download the results as a PDF, and verify every transaction in the in-app history or on Etherscan. A help screen with rules and FAQs is always available for guidance.
+The campaign owner can mark a campaign inactive once voting is complete, after which no further votes can be cast. Every campaign and candidate has a unique blockchain address, so results are fully transparent: anyone can view the votes and the winner, download the results as a PDF, and verify every transaction in the in-app history or on Etherscan. A help screen with rules and FAQs is always available for guidance.
 
 The application is also accessible to visually impaired users through voiceover on hover, and supports multiple languages with a single click.
 
@@ -769,7 +865,7 @@ The application is also accessible to visually impaired users through voiceover 
 - Cast votes for candidates through Metamask
 - Smart contracts for all campaign and voting operations
 - Mark a campaign inactive once voting is done, locking out further votes
-- Authentication required — no campaign is accessible without logging in
+- Authentication required: no campaign is accessible without logging in
 - ID verification and an eligible-voter list (Voter ID and Social Security)
 - Download voting results as a PDF
 - Polished UI: card designs, colors, buttons, animations, icons, and imagery
@@ -820,7 +916,7 @@ The application is also accessible to visually impaired users through voiceover 
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
@@ -828,7 +924,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > This project leverages cutting-edge Big Data technologies to process financial data from Splitwise, both in real-time and batch modes, providing valuable insights with lightning speed. Utilizing a powerful stack that includes Kafka, Spark, Spring Boot, Cassandra, and Docker, this project showcases the seamless integration and real-time processing capabilities of modern Big Data tools. Whether you're tracking shared expenses with friends or analyzing large datasets for business decisions, this system delivers fast, efficient, and scalable solutions.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** May 2023
 - **Project page:** https://keshav.codes/bigdata/ (screenshots and diagrams are on that page)
 - **Tech:** Apache Kafka, Apache Spark, Spring Boot, Apache Hadoop, Apache Cassandra, Docker, Kotlin, Bash, Git
@@ -885,7 +981,7 @@ Docker Desktop should look like this:
 
 *Figure: Docker Desktop*
 
-Give Cassandra and Kafka about 60 seconds to start. The `cassandra-init` service is expected to stop after ~65 seconds (depending on machine speed) once it has initialized the database — if it stops before the database is ready, run it again and wait another 60 seconds. This is only needed the first time.
+Give Cassandra and Kafka about 60 seconds to start. The `cassandra-init` service is expected to stop after ~65 seconds (depending on machine speed) once it has initialized the database. If it stops before the database is ready, run it again and wait another 60 seconds. This is only needed the first time.
 
 Once Cassandra is up and initialized, start the `jobscheduler` service, then register a Splitwise user:
 
@@ -912,15 +1008,15 @@ Finally, start the `sparkanalysis` service to generate reports into the [output]
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
-# Chain Reaction Game with AI: A Minimax Algorithm Challenge
+# Chain Reaction Game: Play Online Against a Minimax AI
 
-> Imagine a classic board game with a twist: a strategic challenge powered by advanced AI. Chain Reaction combines Angular 15 and the Minimax algorithm to create a web-based game where players vie for control of the board. With sleek Angular Material design and AI that intelligently counters your moves, this game offers a compelling blend of strategy and technology. Play against friends or test your skills against an AI opponent on a dynamic web platform hosted on Firebase.
+> Play the Chain Reaction grid game online against a Minimax AI or a friend. Learn the rules and strategy, and see how the AI works, with full TypeScript source.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** December 2022
 - **Project page:** https://keshav.codes/chainreaction/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Javascript, Typescript, Angular, Firebase
@@ -930,19 +1026,30 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 ---
 
-> Live demo: https://chainreactionai.web.app/
+> **[Play Chain Reaction in your browser](https://chainreactionai.web.app/)** against the AI or a friend. The [source code is on GitHub](https://github.com/keshavlingala/ChainReactionMinMax).
 
 ## Abstract
 
 Chain Reaction is a turn-based board game built from scratch as an Angular 15 web application, with an AI opponent driven by the Minimax algorithm written in TypeScript. Players take turns placing orbs on a grid; when a cell reaches critical mass it explodes into its neighbors, converting their orbs and often triggering cascading chain reactions. The objective is to eliminate every opponent orb from the board. The app supports human vs. human, human vs. computer, and computer vs. computer with human interaction, and tracks a live scoreboard throughout the game. It is hosted on Firebase and playable in any browser.
 
-## The Game
+## How to Play Chain Reaction
 
-Chain Reaction is a deterministic, perfect-information combinatorial game for two to eight players — no dice, no hidden state, yet remarkably unpredictable in practice. The board is an *m × n* grid (typically 9 × 6). Each cell has a critical mass equal to its number of orthogonally adjacent cells: 4 for interior cells, 3 along the edges, and 2 in the corners.
+Chain Reaction is a deterministic, perfect-information combinatorial game for two to eight players: no dice, no hidden state, yet remarkably unpredictable in practice. The board is an *m × n* grid (typically 9 × 6). Each cell has a critical mass equal to its number of orthogonally adjacent cells: 4 for interior cells, 3 along the edges, and 2 in the corners.
 
-Players take turns placing an orb in an empty cell or one that already holds their own orbs. When a cell's orb count reaches its critical mass, it explodes: it loses orbs equal to its critical mass and sends one orb to each orthogonally adjacent cell. Any opponent orbs in those cells are converted to the exploding player's color, which can set off further explosions — a chain reaction that continues until every cell is stable. A player is out once they lose all of their orbs.
+Players take turns placing an orb in an empty cell or one that already holds their own orbs. When a cell's orb count reaches its critical mass, it explodes: it loses orbs equal to its critical mass and sends one orb to each orthogonally adjacent cell. Any opponent orbs in those cells are converted to the exploding player's color, which can set off further explosions, a chain reaction that continues until every cell is stable. A player is out once they lose all of their orbs.
 
-## Heuristic Strategy
+This version is for two players, each a human or the AI, on a square board from 2 × 2 up to 5 × 5.
+
+## Chain Reaction Strategy
+
+A few habits follow directly from the rules:
+
+- **Take corners early.** A corner explodes at 2 orbs and has only two neighbors, so it is the quickest cell to load and the hardest to attack.
+- **Then work the edges.** They need 3 orbs and have three neighbors. Interior cells need 4 and can be hit from every side.
+- **Count before you place.** A cell one orb short of its critical mass is a threat. Don't build next to an opponent's loaded cell unless you can explode first.
+- **Don't trust the score.** One explosion can convert a whole cluster, so a big lead in orbs can vanish in a single turn.
+
+## How the AI Scores a Position
 
 A player's score is the total number of orbs they hold on the board. The heuristic for any non-terminal state is `currentPlayerScore − opponentScore`. Terminal states return `+Infinity` if the maximizing player has won and `−Infinity` if they have lost.
 
@@ -1002,9 +1109,9 @@ The game models the board as a grid of cells, encodes the explosion and chain-re
 
 ### Optimization
 
-The naive search is extremely expensive. Each move expands into a modified DFS/BFS over the board to compute the resulting state, and that expansion happens for every candidate move at every layer of the Minimax tree. On a 5 × 5 board a player can have ~25 possible moves; at a search depth of 3 that is roughly `n³` move combinations, and if each state evaluation costs about `n⁴`, the worst case approaches `O(n⁶)` — dangerously slow.
+The naive search is extremely expensive. Each move expands into a modified DFS/BFS over the board to compute the resulting state, and that expansion happens for every candidate move at every layer of the Minimax tree. On a 5 × 5 board a player can have ~25 possible moves; at a search depth of 3 that is roughly `n³` move combinations, and if each state evaluation costs about `n⁴`, the worst case approaches `O(n⁶)`, which is dangerously slow.
 
-The key observation was that the same board states recur constantly across the search. Adding memoization to every state-independent function — `actions`, `result`, `maxValue`, `minValue`, and `utility` — caches these repeated computations and brings the decision time down dramatically.
+The key observation was that the same board states recur constantly across the search. Adding memoization to every state-independent function (`actions`, `result`, `maxValue`, `minValue`, and `utility`) caches these repeated computations and brings the decision time down dramatically.
 
 ```typescript
 const memorize = new Map<string, any>();
@@ -1051,7 +1158,7 @@ Chain Reaction brings a classic strategy game to the web and pairs it with a Min
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
@@ -1059,7 +1166,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > Imagine effortlessly managing all your transactions from a single, intuitive interface. This project delivers a cutting-edge payment portal that seamlessly integrates a sleek Angular front-end with a robust Spring Boot REST API and a MySQL backend. From logging in and making transactions to reviewing your transaction history and analyzing data through dynamic dashboards, this application ensures a smooth, efficient payment experience. Explore the advanced features of this full-stack solution and experience the future of digital payments.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** August 2021
 - **Project page:** https://keshav.codes/payment-dbs/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Javascript, Typescript, Angular, Spring Boot, MySQL, PWA
@@ -1069,13 +1176,13 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 ---
 
-A payment portal front end integrated with a Spring Boot backend — the [Payment Spring Server](https://github.com/keshavlingala/payment-project).
+A payment portal front end integrated with a Spring Boot backend, the [Payment Spring Server](https://github.com/keshavlingala/payment-project).
 
 ## Employee Login (Optional)
 
 *Figure: Login Screen*
 
-## Home Screen — Transaction Form
+## Home Screen: Transaction Form
 
 *Figure: Home Page*
 
@@ -1111,7 +1218,7 @@ A REST API exposing minimal endpoints with CRUD operations over a MySQL 5 databa
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
@@ -1119,7 +1226,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > Imagine a system where managing and fixing potholes is streamlined and efficient. Bump is a cutting-edge pothole management application designed to bridge the gap between citizens, contractors, and government authorities. Built with Angular and Spring Boot, and utilizing AWS and Firebase, Bump allows citizens to report potholes with just a few clicks, including GPS location and photos. Contractors can bid on repair jobs, and the government can oversee the entire process, ensuring timely resolutions. With a Progressive Web App (PWA) design, Bump offers offline capabilities, mobile responsiveness, and a user-friendly interface for all stakeholders. Revolutionize pothole management and improve public infrastructure with Bump.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** May 2021
 - **Project page:** https://keshav.codes/bump/ (screenshots and diagrams are on that page)
 - **Tech:** Angular, Spring Boot, AWS, MySQL, Firebase, PWA, Jira, Bootstrap
@@ -1135,7 +1242,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 Bump was built around a problem statement from the Smart India Hackathon (SIH):
 
-> **Problem:** Goa faced heavy rains, and potholes became the government's biggest maintenance challenge. The core issue is coordination — there is a fundamental disconnect between civil agencies, the public, and elected representatives. The goal is a mobile-based dynamic reporting system that keeps information flowing between all stakeholders and improves governance through greater public involvement.
+> **Problem:** Goa faced heavy rains, and potholes became the government's biggest maintenance challenge. The core issue is coordination: there is a fundamental disconnect between civil agencies, the public, and elected representatives. The goal is a mobile-based dynamic reporting system that keeps information flowing between all stakeholders and improves governance through greater public involvement.
 
 - **Organization:** Govt. of Goa
 - **Category:** Software
@@ -1191,7 +1298,7 @@ Citizens upload pothole details, with the location captured automatically via GP
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
@@ -1199,7 +1306,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > Imagine managing a high-tech conference room with an intuitive and fast admin dashboard. This Smart Conference Room IoT Dashboard leverages Angular 11 and Angular Material to deliver a sleek, high-performance interface for managing IoT devices and room settings. With real-time updates, dynamic charts, and customizable layouts, this dashboard provides a seamless experience for monitoring and controlling smart conference environments. Hosted on GitHub, it offers a robust solution for modern administrative needs.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** March 2021
 - **Project page:** https://keshav.codes/admin-dashboard/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Javascript, Typescript, Angular, Firebase
@@ -1217,7 +1324,7 @@ A sample admin dashboard for a smart-conference IoT room, built with Angular 11,
 ## Features
 
 - Built on Angular 11 for a high-performance front end
-- UI updates automatically — no page refresh needed
+- UI updates automatically, no page refresh needed
 - Lazy loading: components load only just before the user needs them
 - Google Material Design throughout
 - Adjustable, resizable layout
@@ -1283,7 +1390,7 @@ Data tables with a detail view:
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
@@ -1291,7 +1398,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > Imagine transforming lengthy articles, documents, or webpages into concise summaries with just a click. The Synopsis Chrome Extension does just that, leveraging advanced NLP and machine learning to automatically highlight key points and generate succinct summaries. Perfect for anyone needing quick insights or detailed overviews, this tool enhances your browsing experience by distilling information and emphasizing essential content.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** February 2021
 - **Project page:** https://keshav.codes/synopsis/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Javascript, Python, Keras, TensorFlow, Jira
@@ -1323,7 +1430,7 @@ A Chrome extension that summarizes any article, document, webpage, or essay in a
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
@@ -1331,7 +1438,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > Imagine a Telegram chatbot that not only tells jokes and provides weather updates but also fetches audio from YouTube. This Telegram NLP ChatBot is built with Node.js and integrates DialogFlow for natural language processing. It features functionalities such as fetching movie details, searching YouTube videos, and converting YouTube content to MP3. Easily interact with the bot via commands and enjoy a seamless experience in managing various tasks through Telegram.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** January 2021
 - **Project page:** https://keshav.codes/edithminibot/ (screenshots and diagrams are on that page)
 - **Tech:** NodeJS, Javascript, Typescript
@@ -1375,15 +1482,15 @@ Example commands:
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
-# Dynamic Timeline for Angular: angular2-timeline
+# Angular Timeline Component: angular2-timeline
 
-> Build visually compelling timelines effortlessly with angular2-timeline—a CSS-based Angular library designed to display dynamic data in a sleek, customizable timeline view. Tailor the design and colors of each timeline item to suit your application's style, ensuring that your content stands out. Perfect for creating responsive timelines that look great on any device, this library offers simple installation and intuitive usage to streamline your development process. Elevate your Angular projects with a timeline component that’s both powerful and easy to implement.
+> A responsive Angular timeline component with custom dot colors. Covers the angular2-timeline npm library and a small standalone version to copy for Angular 17+.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** August 2020
 - **Project page:** https://keshav.codes/angular2-timeline/ (screenshots and diagrams are on that page)
 - **Tech:** Angular, CSS, HTML, Typescript
@@ -1399,7 +1506,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 A lightweight, CSS-based Angular library, published to npm, for rendering dynamic data as a clean, responsive timeline. Each item's colors are individually customizable so the component blends into any design.
 
-> This library is no longer maintained.
+> This library is no longer maintained. It was built for Angular 10 and last published in August 2020. On a newer version, copy the [standalone component below](#angular-timeline-without-a-library) instead.
 
 ## Installation
 
@@ -1489,7 +1596,68 @@ Set a dot color per item with a HEX code:
 </timeline>
 ```
 
-# Features
+## Angular Timeline Without a Library
+
+A vertical timeline needs very little code, so on Angular 17 and up I'd write it as a standalone component rather than install a package. The line is a left border, and the dot is positioned on top of it:
+
+```typescript
+import {Component, Input} from '@angular/core';
+
+@Component({
+  selector: 'timeline-item',
+  standalone: true,
+  template: `
+    <span class="dot" [style.background-color]="color"></span>
+    <ng-content></ng-content>
+  `,
+  styles: [`
+    :host {
+      display: block;
+      position: relative;
+      padding: 0 0 24px 28px;
+      border-left: 3px solid #007bff7a;
+    }
+    .dot {
+      position: absolute;
+      left: -8px;
+      top: 4px;
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+    }
+  `],
+})
+export class TimelineItemComponent {
+  @Input() color = '#ec407a';
+}
+```
+
+Then loop over your data. Anything you put inside the tag becomes the content of that item:
+
+```typescript
+@Component({
+  selector: 'app-root',
+  standalone: true,
+  imports: [TimelineItemComponent],
+  template: `
+    @for (event of events; track event.title) {
+      <timeline-item [color]="event.color">
+        <h3>{{ event.title }}</h3>
+        <p>{{ event.date }}</p>
+      </timeline-item>
+    }
+  `,
+})
+export class AppComponent {
+  events = [
+    {title: 'Kickoff', date: 'Jan 2026', color: '#ec407a'},
+    {title: 'Beta', date: 'Mar 2026', color: '#26c6da'},
+    {title: 'Launch', date: 'Jun 2026', color: '#ffc107'},
+  ];
+}
+```
+
+## Features
 
 - Mobile responsive
 - Customizable dot color for each timeline item
@@ -1498,7 +1666,7 @@ Set a dot color per item with a HEX code:
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
@@ -1506,7 +1674,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > Imagine a vibrant online community where artists and art enthusiasts come together to share their creativity. Aakarshan Artboard is a dynamic social media platform that bridges the gap between artists and their audience. Designed with sleek Google Material Design, this platform allows you to create an account, upload your artwork, and connect with friends through likes, comments, and shares. Whether you’re on the go or at home, Aakarshan Artboard’s mobile responsiveness and lightning-fast performance ensure a seamless experience. Plus, with push notifications and the option to install it as a Progressive Web App (PWA), you can stay connected to the art community anytime, anywhere.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** June 2019
 - **Project page:** https://keshav.codes/aakarshan/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Bootstrap, Angular, Typescript, Firebase, PWA
@@ -1568,13 +1736,13 @@ Anyone with an email address can create an account and share images with the res
 
 ### Fast page loads
 
-Dynamic post loading (infinite scrolling), caching, and offline support through the PWA keep things quick — the app loads in under 3 seconds on an average mobile connection.
+Dynamic post loading (infinite scrolling), caching, and offline support through the PWA keep things quick. The app loads in under 3 seconds on an average mobile connection.
 
 *Figure: Speed and Performance*
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
@@ -1582,7 +1750,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > Imagine a dynamic platform where students collaborate effortlessly, stay updated, and manage their academic lives in one place. This project brings that vision to life with a vibrant Angular-based dashboard integrated with Google Firebase and Bootstrap. Whether you're posting updates, managing events, tackling quizzes, or sharing status updates, this platform is designed for seamless interaction and collaboration. Awarded 2nd place in the Scholar Jet Wayfair competition, this dashboard revolutionizes student engagement with intuitive features and a user-friendly interface.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** May 2019
 - **Project page:** https://keshav.codes/seeinghome/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Javascript, Typescript, Angular, Firebase, Bootstrap
@@ -1642,7 +1810,7 @@ Every user has their own profile showing the posts they've uploaded.
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
 
@@ -1650,7 +1818,7 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 > Imagine a dynamic movie app that keeps you updated with the latest YIFY torrents. Havmor Movies, inspired by Popcorn Time 🍿, offers a seamless experience to browse and download free movies using the open-source Popcorn Times API. With automatic updates from the YIFY database and detailed movie information from OMDB API 🧠, this Angular-based web app provides a hassle-free way to enjoy the latest films. Note: This app is no longer operational.
 
-- **Author:** Keshav Lingala (Senior Software Engineer) — https://keshav.codes
+- **Author:** Keshav Lingala (Senior Software Engineer), https://keshav.codes
 - **Published:** April 2019
 - **Project page:** https://keshav.codes/havmor-movies/ (screenshots and diagrams are on that page)
 - **Tech:** HTML, CSS, Javascript, Typescript, Angular, Bootstrap, Firebase
@@ -1663,13 +1831,13 @@ From the project archive of Keshav Lingala — https://keshav.codes. Machine-rea
 
 ## Overview
 
-> This app is no longer functional — the API it depended on is no longer available.
+> This app is no longer functional because the API it depended on is no longer available.
 
 Havmor Movies is an Angular web app for quickly finding the latest YIFY movie torrents, inspired by Popcorn Time 🍿. New releases appeared in the app as soon as the YIFY database updated, and detailed movie information was pulled from a third-party movie API 🧠.
 
 ## Movie Details
 
-Get the full details of a movie before downloading it — all in a single click.
+Get the full details of a movie before downloading it, all in a single click.
 
 *Figure: Movie Description*
 
@@ -1677,6 +1845,6 @@ Movies could be downloaded directly, with no advertisements.
 
 ---
 
-From the project archive of Keshav Lingala — https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
+From the project archive of Keshav Lingala: https://keshav.codes. Machine-readable index: https://keshav.codes/llms.txt
 
 ---
